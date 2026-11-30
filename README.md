@@ -1,39 +1,51 @@
 # TANDEM
 
-TANDEM helps researchers trace genetic-interaction results from dual-guide CRISPR screens back to the measured counts. It keeps the order of the two guides, the sample information, and the source records for each result.
+Dual-guide CRISPR screens test how perturbing two genes together changes a cellular phenotype. A reported gene-pair result may summarize several guide constructs, and the analysis method determines how those constructs are grouped. TANDEM links GRAPE and GEMINI results back to the recorded guide positions, sample groups, and measured counts. Researchers can check what each result represents before interpreting it or choosing pairs for follow-up.
 
-- **GRAPE** fits an additive expectation for each ordered target pair and reports how the observed result differs from that expectation.
-- **GEMINI** models gene effects and guide-related variation. It reports one canonical gene-pair identity for reciprocal target orders.
-- **The TANDEM reporter** shows where each method's results came from and distinguishes observed zeros, missing counts, exclusions, and masked fields.
+## Key features
 
-The methods produce separate scores and statistical outputs. The reporter supports observed-data summaries and endpoint interpretation. Biological accuracy, method agreement and temporal interaction estimates are outside this qualification.
+- **Trace results to their source.** Follow a reported pair to its linked guide constructs, count records, and baseline or endpoint samples.
+- **Read values and their states together.** Distinguish a measured zero, a missing observation, a removed GRAPE pair, and a masked GEMINI field.
+- **Inspect reports in a browser or spreadsheet.** The bundled examples produce SVG plots, tab-separated tables, and JSON files with source and output checksums.
 
-## Quick start
+## How GRAPE, GEMINI, and TANDEM work together
 
-Use a native Terminal on an Apple Silicon Mac. Install Git, the Xcode Command Line Tools, Rust and Cargo, and native Python 3.11 before starting. The [installation guide](docs/INSTALL-AND-EXAMPLES.md) lists exact requirements and how to check them.
+Start with a count table, the identities and positions of both guides in each construct, and a sample map. GRAPE and GEMINI can use the same selected counts, with each method applying its own processing.
 
-```sh
+| Component | What it does |
+| --- | --- |
+| **GRAPE** | Fits an additive expectation and reports how the observed response differs from it. It retains target order when reporting a pair. |
+| **GEMINI** | Models gene effects and guide-related variation. It uses one canonical gene-pair identity for both target orders. |
+| **TANDEM reporter** | Links each method's results to the source observations and preserves its scores, statistical fields, and result states alongside its method name. It can also report observed counts alone. |
+
+## Quick Start
+
+Open a native Terminal on an Apple Silicon Mac. Before running these commands, check Git, Xcode Command Line Tools, Rust and Cargo, and native Python 3.11 using the [installation guide](docs/INSTALL-AND-EXAMPLES.md). For the private repository, you need read access and [GitHub HTTPS authentication](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#https).
+
+```bash
 git clone https://github.com/Yoonecorn/TANDEM.git tandem
 cd tandem
 ./install.sh
 ./run-examples.sh demo-results
-open demo-results/01-observed/report/report.svg
 ```
 
-Use a new folder name for each run. Installation puts build files and the Python environment inside the checkout. The examples include an observed zero, a GRAPE removal, and separate GRAPE and GEMINI results from shared synthetic counts.
+When you see `Examples and verified reports:`, open `demo-results/01-observed/report/report.svg` in your browser. The three synthetic examples show an observed zero, a native GRAPE removal, and separate GRAPE and GEMINI results from shared counts. Use a new output folder name if you run the examples again. The build files and Python environment stay inside the checkout.
 
-The tested native setup is Apple Silicon M4 Pro with macOS 27.2.1, Rust 1.100.0 and CPython 3.11.18. The installer requires Apple Silicon. The installation guide documents Python selection and the supported package inputs.
+## Validation on GSE116198
 
-## Documentation and citation
+TANDEM was tested on deposited CRISPR interference data from K562 and Jurkat cells. The ledger retained 1,044,484 ordered constructs and all 20 measurement columns. In Jurkat, 44,747 constructs with missing selected counts remained traceable after exclusion from both method inputs. The results establish computational traceability and reproducibility for the tested profiles. The [GSE116198 guide](docs/GSE116198.md) describes the workflow and the two separately downloaded inputs.
 
-- [User manual](docs/USER-MANUAL.md) for worked examples, input preparation, output interpretation, and troubleshooting.
-- [Input contract](docs/INPUT-CONTRACT.md) for exact source bindings and native run mappings.
-- [GSE116198 guide](docs/GSE116198.md) for the accession-specific workflow using separately obtained processed data.
-- [Manuscript PDF](docs/TANDEM-Manuscript.pdf) for design, real-data qualification, benchmarks and upstream references.
-- [Citation metadata](CITATION.cff) for citing the software and the exact Git commit used in your work.
+## Platform and scientific scope
 
-The manuscript describes the frozen E10 scientific implementation. This repository packages that implementation with Apple Silicon installation instructions and the validated synthetic examples.
+The installer requires native Apple Silicon. The online setup was tested on an M4 Pro with macOS 27.2.1, Rust 1.100.0, and CPython 3.11.18. See the [installation guide](docs/INSTALL-AND-EXAMPLES.md) for Python selection and offline installation.
 
-## License and attribution
+Interpret each method's results under its own model. Biological accuracy, cross-method agreement, and temporal interaction estimates are outside this validation. See [claims and limitations](docs/CLAIMS-AND-LIMITATIONS.md).
 
-First-party TANDEM code is available under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE). GRAPE, GEMINI, ICU4C and the bundled Python sources retain their upstream license terms. See [copyright and attribution](COPYRIGHT), [third-party notices](notices/), and [Python vendor notices](reporter/SOURCE-NOTICES.txt).
+## Documentation, citation, and licenses
+
+- [User manual](docs/USER-MANUAL.md) for input preparation, worked examples, interpretation, and troubleshooting.
+- [Input contract](docs/INPUT-CONTRACT.md) for the exact file formats and source mappings.
+- [Manuscript PDF](docs/TANDEM-Manuscript.pdf) for the design, real-data validation, and upstream references.
+- [Citation metadata](CITATION.cff) for citing TANDEM. Record the commit you used in your analysis.
+
+TANDEM's first-party code is available under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE). Upstream components retain their own license terms. See [copyright and attribution](COPYRIGHT), the [third-party notices](notices/), and the [Python vendor notices](reporter/SOURCE-NOTICES.txt).
