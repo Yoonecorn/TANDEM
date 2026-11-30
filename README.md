@@ -1,6 +1,13 @@
 # TANDEM
 
-Dual-guide CRISPR screens test how perturbing two genes together changes a cellular phenotype. A reported gene-pair result may summarize several guide constructs, and the analysis method determines how those constructs are grouped. TANDEM links GRAPE and GEMINI results back to the recorded guide positions, sample groups, and measured counts. Researchers can check what each result represents before interpreting it or choosing pairs for follow-up.
+TANDEM is an integrated computational framework for
+reproducible analysis of combinatorial CRISPR screens.
+It connects ordered dual-guide observations with
+complementary genetic-interaction analyses from GRAPE
+and GEMINI while preserving source provenance,
+biological identities, and method-specific results.
+
+**[User Manual](docs/USER-MANUAL.md)** · **[Scientific Manuscript (PDF)](docs/TANDEM-Manuscript.pdf)**
 
 ## Key features
 
@@ -43,9 +50,7 @@ Interpret each method's results under its own model. Biological accuracy, cross-
 
 ## Documentation, citation, and licenses
 
-- [User manual](docs/USER-MANUAL.md) for input preparation, worked examples, interpretation, and troubleshooting.
 - [Input contract](docs/INPUT-CONTRACT.md) for the exact file formats and source mappings.
-- [Manuscript PDF](docs/TANDEM-Manuscript.pdf) for the design, real-data validation, and upstream references.
 - [Citation metadata](CITATION.cff) for citing TANDEM. Record the commit you used in your analysis.
 
 TANDEM's first-party code is available under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE). Upstream components retain their own license terms. See [copyright and attribution](COPYRIGHT), the [third-party notices](notices/), and the [Python vendor notices](reporter/SOURCE-NOTICES.txt).
