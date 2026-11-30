@@ -1,0 +1,125 @@
+{
+  "constructs": [
+    {
+      "aliases": [
+        "alias:c0"
+      ],
+      "guide_a": "ILLUSTRATIVE:c0:1",
+      "guide_b": "ILLUSTRATIVE:c0:2",
+      "id": "c0",
+      "provenance": "Targets and construct IDs exact native provenance; guide-position IDs authored for software demonstration",
+      "target_a": "A",
+      "target_b": "A"
+    },
+    {
+      "aliases": [
+        "alias:c1"
+      ],
+      "guide_a": "ILLUSTRATIVE:c1:1",
+      "guide_b": "ILLUSTRATIVE:c1:2",
+      "id": "c1",
+      "provenance": "Targets and construct IDs exact native provenance; guide-position IDs authored for software demonstration",
+      "target_a": "B",
+      "target_b": "B"
+    }
+  ],
+  "counts": [
+    {
+      "construct": "c0",
+      "locator": {
+        "column": "T0_R1",
+        "identity_column": "gRNA",
+        "row": 0,
+        "sample_column": null
+      },
+      "sample": "T0_R1",
+      "source": {
+        "path": "counts.tsv",
+        "sha256": "4c2d882b8e719e9567344d3ba709996f116d2d8d386c06cf1535e75f5e061849"
+      },
+      "state": "OBSERVED",
+      "value": 1000
+    },
+    {
+      "construct": "c0",
+      "locator": {
+        "column": "T1_R1",
+        "identity_column": "gRNA",
+        "row": 0,
+        "sample_column": null
+      },
+      "sample": "T1_R1",
+      "source": {
+        "path": "counts.tsv",
+        "sha256": "4c2d882b8e719e9567344d3ba709996f116d2d8d386c06cf1535e75f5e061849"
+      },
+      "state": "OBSERVED",
+      "value": 0
+    },
+    {
+      "construct": "c1",
+      "locator": {
+        "column": "T0_R1",
+        "identity_column": "gRNA",
+        "row": 1,
+        "sample_column": null
+      },
+      "sample": "T0_R1",
+      "source": {
+        "path": "counts.tsv",
+        "sha256": "4c2d882b8e719e9567344d3ba709996f116d2d8d386c06cf1535e75f5e061849"
+      },
+      "state": "OBSERVED",
+      "value": 1000
+    },
+    {
+      "construct": "c1",
+      "locator": {
+        "column": "T1_R1",
+        "identity_column": "gRNA",
+        "row": 1,
+        "sample_column": null
+      },
+      "sample": "T1_R1",
+      "source": {
+        "path": "counts.tsv",
+        "sha256": "4c2d882b8e719e9567344d3ba709996f116d2d8d386c06cf1535e75f5e061849"
+      },
+      "state": "OBSERVED",
+      "value": 500
+    }
+  ],
+  "effects": [],
+  "provenance": "New synthetic software demonstration; authored guides/time, no biological or performance evidence",
+  "reviews": [],
+  "runs": [],
+  "samples": [
+    {
+      "aliquot": "T0_R1",
+      "baseline": "T0_R1",
+      "condition": "illustrative",
+      "culture": "R1",
+      "id": "T0_R1",
+      "lineage": "lineage:R1",
+      "provenance": "Authored illustrative day metadata; source fixture has endpoint labels only",
+      "reference": "declared common baseline",
+      "time": 0,
+      "unit": "day"
+    },
+    {
+      "aliquot": "T1_R1",
+      "baseline": "T0_R1",
+      "condition": "illustrative",
+      "culture": "R1",
+      "id": "T1_R1",
+      "lineage": "lineage:R1",
+      "provenance": "Authored illustrative day metadata; source fixture has endpoint labels only",
+      "reference": "declared common baseline",
+      "time": 3,
+      "unit": "day"
+    }
+  ],
+  "schema": "tandem-observed-report-input-1",
+  "study": "SYNTHETIC ILLUSTRATIVE observed zero software example",
+  "time_unit": "day"
+}

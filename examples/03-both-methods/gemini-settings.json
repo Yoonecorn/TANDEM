@@ -1,0 +1,21 @@
+{
+  "constant": 32.0,
+  "control": "NT",
+  "force": false,
+  "iterations": 20,
+  "mixture_iterations": 4096,
+  "nc_pairs": [
+    "G01;G02",
+    "G01;G03",
+    "G02;G03",
+    "G04;G05",
+    "G04;G06",
+    "G05;G06",
+    "G01;G04",
+    "G02;G05",
+    "G03;G07"
+  ],
+  "normalize": true,
+  "significance_profile": "deterministic_two_normal_v1",
+  "threshold": 0.001
+}

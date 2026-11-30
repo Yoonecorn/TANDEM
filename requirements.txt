@@ -1,0 +1,5 @@
+# External reporter runtime dependency for CPython 3.9 or 3.11 on Apple Silicon macOS.
+# The other five Python libraries ship under reporter/vendor/.
+rpds-py==0.27.1 \
+    --hash=sha256:62ac3d4e3e07b58ee0ddecd71d6ce3b1637de2d373501412df395a0ec5f9beb5 \
+    --hash=sha256:1fea2b1a922c47c51fd07d656324531adc787e415c8b116530a1d29c0516c62d

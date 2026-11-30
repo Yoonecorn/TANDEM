@@ -1,0 +1,20 @@
+[package]
+name = "tandem-gemini"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.89"
+publish = false
+license = "(MIT OR Apache-2.0) AND BSD-3-Clause"
+
+
+[dependencies]
+libm = { version = "=0.2.16", default-features = false }
+serde_json = { version = "=1.0.145", default-features = false, features = ["std", "float_roundtrip"] }
+
+[[bin]]
+name = "tandem-gemini"
+path = "src/main.rs"
+
+[features]
+default = []
+allocation-profile = []

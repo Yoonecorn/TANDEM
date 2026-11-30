@@ -1,0 +1,2108 @@
+{
+  "constructs": [
+    {
+      "aliases": [
+        "G01a1;G01a1"
+      ],
+      "guide_a": "G01a1",
+      "guide_b": "G01a1",
+      "id": "C0000",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G01",
+      "target_b": "G01"
+    },
+    {
+      "aliases": [
+        "G02a1;G02a1"
+      ],
+      "guide_a": "G02a1",
+      "guide_b": "G02a1",
+      "id": "C0001",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G02",
+      "target_b": "G02"
+    },
+    {
+      "aliases": [
+        "G03a1;G03a1"
+      ],
+      "guide_a": "G03a1",
+      "guide_b": "G03a1",
+      "id": "C0002",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G03",
+      "target_b": "G03"
+    },
+    {
+      "aliases": [
+        "G04a1;G04a1"
+      ],
+      "guide_a": "G04a1",
+      "guide_b": "G04a1",
+      "id": "C0003",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G04",
+      "target_b": "G04"
+    },
+    {
+      "aliases": [
+        "G05a1;G05a1"
+      ],
+      "guide_a": "G05a1",
+      "guide_b": "G05a1",
+      "id": "C0004",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G05",
+      "target_b": "G05"
+    },
+    {
+      "aliases": [
+        "G06a1;G06a1"
+      ],
+      "guide_a": "G06a1",
+      "guide_b": "G06a1",
+      "id": "C0005",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G06",
+      "target_b": "G06"
+    },
+    {
+      "aliases": [
+        "G07a1;G07a1"
+      ],
+      "guide_a": "G07a1",
+      "guide_b": "G07a1",
+      "id": "C0006",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G07",
+      "target_b": "G07"
+    },
+    {
+      "aliases": [
+        "NTa1;NTa1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "NTa1",
+      "id": "C0007",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "G01a1;G02a1"
+      ],
+      "guide_a": "G01a1",
+      "guide_b": "G02a1",
+      "id": "C0008",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G01",
+      "target_b": "G02"
+    },
+    {
+      "aliases": [
+        "G02a1;G01a1"
+      ],
+      "guide_a": "G02a1",
+      "guide_b": "G01a1",
+      "id": "C0009",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G02",
+      "target_b": "G01"
+    },
+    {
+      "aliases": [
+        "G01a1;G03a1"
+      ],
+      "guide_a": "G01a1",
+      "guide_b": "G03a1",
+      "id": "C0010",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G01",
+      "target_b": "G03"
+    },
+    {
+      "aliases": [
+        "G03a1;G01a1"
+      ],
+      "guide_a": "G03a1",
+      "guide_b": "G01a1",
+      "id": "C0011",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G03",
+      "target_b": "G01"
+    },
+    {
+      "aliases": [
+        "G02a1;G03a1"
+      ],
+      "guide_a": "G02a1",
+      "guide_b": "G03a1",
+      "id": "C0012",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G02",
+      "target_b": "G03"
+    },
+    {
+      "aliases": [
+        "G03a1;G02a1"
+      ],
+      "guide_a": "G03a1",
+      "guide_b": "G02a1",
+      "id": "C0013",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G03",
+      "target_b": "G02"
+    },
+    {
+      "aliases": [
+        "G04a1;G05a1"
+      ],
+      "guide_a": "G04a1",
+      "guide_b": "G05a1",
+      "id": "C0014",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G04",
+      "target_b": "G05"
+    },
+    {
+      "aliases": [
+        "G05a1;G04a1"
+      ],
+      "guide_a": "G05a1",
+      "guide_b": "G04a1",
+      "id": "C0015",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G05",
+      "target_b": "G04"
+    },
+    {
+      "aliases": [
+        "G04a1;G06a1"
+      ],
+      "guide_a": "G04a1",
+      "guide_b": "G06a1",
+      "id": "C0016",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G04",
+      "target_b": "G06"
+    },
+    {
+      "aliases": [
+        "G06a1;G04a1"
+      ],
+      "guide_a": "G06a1",
+      "guide_b": "G04a1",
+      "id": "C0017",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G06",
+      "target_b": "G04"
+    },
+    {
+      "aliases": [
+        "G05a1;G06a1"
+      ],
+      "guide_a": "G05a1",
+      "guide_b": "G06a1",
+      "id": "C0018",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G05",
+      "target_b": "G06"
+    },
+    {
+      "aliases": [
+        "G06a1;G05a1"
+      ],
+      "guide_a": "G06a1",
+      "guide_b": "G05a1",
+      "id": "C0019",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G06",
+      "target_b": "G05"
+    },
+    {
+      "aliases": [
+        "G01a1;G04a1"
+      ],
+      "guide_a": "G01a1",
+      "guide_b": "G04a1",
+      "id": "C0020",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G01",
+      "target_b": "G04"
+    },
+    {
+      "aliases": [
+        "G04a1;G01a1"
+      ],
+      "guide_a": "G04a1",
+      "guide_b": "G01a1",
+      "id": "C0021",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G04",
+      "target_b": "G01"
+    },
+    {
+      "aliases": [
+        "G02a1;G05a1"
+      ],
+      "guide_a": "G02a1",
+      "guide_b": "G05a1",
+      "id": "C0022",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G02",
+      "target_b": "G05"
+    },
+    {
+      "aliases": [
+        "G05a1;G02a1"
+      ],
+      "guide_a": "G05a1",
+      "guide_b": "G02a1",
+      "id": "C0023",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G05",
+      "target_b": "G02"
+    },
+    {
+      "aliases": [
+        "G03a1;G07a1"
+      ],
+      "guide_a": "G03a1",
+      "guide_b": "G07a1",
+      "id": "C0024",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G03",
+      "target_b": "G07"
+    },
+    {
+      "aliases": [
+        "G07a1;G03a1"
+      ],
+      "guide_a": "G07a1",
+      "guide_b": "G03a1",
+      "id": "C0025",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G07",
+      "target_b": "G03"
+    },
+    {
+      "aliases": [
+        "G01a1;NTa1"
+      ],
+      "guide_a": "G01a1",
+      "guide_b": "NTa1",
+      "id": "C0026",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G01",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G01a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G01a1",
+      "id": "C0027",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G01"
+    },
+    {
+      "aliases": [
+        "G02a1;NTa1"
+      ],
+      "guide_a": "G02a1",
+      "guide_b": "NTa1",
+      "id": "C0028",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G02",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G02a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G02a1",
+      "id": "C0029",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G02"
+    },
+    {
+      "aliases": [
+        "G03a1;NTa1"
+      ],
+      "guide_a": "G03a1",
+      "guide_b": "NTa1",
+      "id": "C0030",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G03",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G03a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G03a1",
+      "id": "C0031",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G03"
+    },
+    {
+      "aliases": [
+        "G04a1;NTa1"
+      ],
+      "guide_a": "G04a1",
+      "guide_b": "NTa1",
+      "id": "C0032",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G04",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G04a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G04a1",
+      "id": "C0033",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G04"
+    },
+    {
+      "aliases": [
+        "G05a1;NTa1"
+      ],
+      "guide_a": "G05a1",
+      "guide_b": "NTa1",
+      "id": "C0034",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G05",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G05a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G05a1",
+      "id": "C0035",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G05"
+    },
+    {
+      "aliases": [
+        "G06a1;NTa1"
+      ],
+      "guide_a": "G06a1",
+      "guide_b": "NTa1",
+      "id": "C0036",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G06",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G06a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G06a1",
+      "id": "C0037",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G06"
+    },
+    {
+      "aliases": [
+        "G07a1;NTa1"
+      ],
+      "guide_a": "G07a1",
+      "guide_b": "NTa1",
+      "id": "C0038",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "G07",
+      "target_b": "NT"
+    },
+    {
+      "aliases": [
+        "NTa1;G07a1"
+      ],
+      "guide_a": "NTa1",
+      "guide_b": "G07a1",
+      "id": "C0039",
+      "provenance": "Synthetic declared ordered guides/targets; same-target inputs have explicit GRAPE single-gene role and GEMINI filtered-control role.",
+      "target_a": "NT",
+      "target_b": "G07"
+    }
+  ],
+  "counts": [
+    {"construct": "C0000", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60000},
+    {"construct": "C0000", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60071},
+    {"construct": "C0000", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60142},
+    {"construct": "C0000", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 55595},
+    {"construct": "C0000", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56243},
+    {"construct": "C0000", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56898},
+    {"construct": "C0000", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 55403},
+    {"construct": "C0000", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56048},
+    {"construct": "C0000", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 0, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56701},
+    {"construct": "C0001", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60350},
+    {"construct": "C0001", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60421},
+    {"construct": "C0001", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60492},
+    {"construct": "C0001", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 53087},
+    {"construct": "C0001", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 53705},
+    {"construct": "C0001", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 54330},
+    {"construct": "C0001", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 51814},
+    {"construct": "C0001", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 52418},
+    {"construct": "C0001", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 1, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 49305},
+    {"construct": "C0002", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60700},
+    {"construct": "C0002", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60771},
+    {"construct": "C0002", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60842},
+    {"construct": "C0002", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62884},
+    {"construct": "C0002", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 63616},
+    {"construct": "C0002", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 64356},
+    {"construct": "C0002", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 64607},
+    {"construct": "C0002", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 65359},
+    {"construct": "C0002", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 2, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 66119},
+    {"construct": "C0003", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61050},
+    {"construct": "C0003", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61121},
+    {"construct": "C0003", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61192},
+    {"construct": "C0003", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 31383},
+    {"construct": "C0003", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 31748},
+    {"construct": "C0003", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 32117},
+    {"construct": "C0003", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26851},
+    {"construct": "C0003", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27163},
+    {"construct": "C0003", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 3, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27479},
+    {"construct": "C0004", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61400},
+    {"construct": "C0004", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61471},
+    {"construct": "C0004", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61542},
+    {"construct": "C0004", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27573},
+    {"construct": "C0004", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 25935},
+    {"construct": "C0004", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26236},
+    {"construct": "C0004", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21042},
+    {"construct": "C0004", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21286},
+    {"construct": "C0004", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 4, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21533},
+    {"construct": "C0005", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61750},
+    {"construct": "C0005", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61821},
+    {"construct": "C0005", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61892},
+    {"construct": "C0005", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33206},
+    {"construct": "C0005", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33592},
+    {"construct": "C0005", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33982},
+    {"construct": "C0005", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 28807},
+    {"construct": "C0005", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29142},
+    {"construct": "C0005", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 5, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29480},
+    {"construct": "C0006", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62100},
+    {"construct": "C0006", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62171},
+    {"construct": "C0006", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62242},
+    {"construct": "C0006", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24701},
+    {"construct": "C0006", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24988},
+    {"construct": "C0006", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23504},
+    {"construct": "C0006", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 19719},
+    {"construct": "C0006", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18548},
+    {"construct": "C0006", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 6, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18763},
+    {"construct": "C0007", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62450},
+    {"construct": "C0007", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62521},
+    {"construct": "C0007", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62592},
+    {"construct": "C0007", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61165},
+    {"construct": "C0007", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61874},
+    {"construct": "C0007", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62592},
+    {"construct": "C0007", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61804},
+    {"construct": "C0007", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62521},
+    {"construct": "C0007", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 7, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 63246},
+    {"construct": "C0008", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60139},
+    {"construct": "C0008", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60210},
+    {"construct": "C0008", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60281},
+    {"construct": "C0008", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21},
+    {"construct": "C0008", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22},
+    {"construct": "C0008", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23},
+    {"construct": "C0008", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22},
+    {"construct": "C0008", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23},
+    {"construct": "C0008", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 8, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24},
+    {"construct": "C0009", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60211},
+    {"construct": "C0009", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60282},
+    {"construct": "C0009", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60353},
+    {"construct": "C0009", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21},
+    {"construct": "C0009", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22},
+    {"construct": "C0009", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23},
+    {"construct": "C0009", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22},
+    {"construct": "C0009", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23},
+    {"construct": "C0009", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 9, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24},
+    {"construct": "C0010", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60278},
+    {"construct": "C0010", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60349},
+    {"construct": "C0010", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60420},
+    {"construct": "C0010", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 59078},
+    {"construct": "C0010", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 59766},
+    {"construct": "C0010", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60462},
+    {"construct": "C0010", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 59862},
+    {"construct": "C0010", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60559},
+    {"construct": "C0010", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 10, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61263},
+    {"construct": "C0011", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60422},
+    {"construct": "C0011", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60493},
+    {"construct": "C0011", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60564},
+    {"construct": "C0011", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 59838},
+    {"construct": "C0011", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60535},
+    {"construct": "C0011", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61239},
+    {"construct": "C0011", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60632},
+    {"construct": "C0011", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61337},
+    {"construct": "C0011", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 11, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62051},
+    {"construct": "C0012", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60489},
+    {"construct": "C0012", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60560},
+    {"construct": "C0012", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60631},
+    {"construct": "C0012", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 74008},
+    {"construct": "C0012", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 74869},
+    {"construct": "C0012", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 75740},
+    {"construct": "C0012", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 79264},
+    {"construct": "C0012", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 80187},
+    {"construct": "C0012", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 12, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 81120},
+    {"construct": "C0013", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60561},
+    {"construct": "C0013", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60632},
+    {"construct": "C0013", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60703},
+    {"construct": "C0013", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 77242},
+    {"construct": "C0013", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 78141},
+    {"construct": "C0013", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 79050},
+    {"construct": "C0013", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 82729},
+    {"construct": "C0013", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 83691},
+    {"construct": "C0013", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 13, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 78722},
+    {"construct": "C0014", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61189},
+    {"construct": "C0014", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61260},
+    {"construct": "C0014", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61331},
+    {"construct": "C0014", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 14125},
+    {"construct": "C0014", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 13286},
+    {"construct": "C0014", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 13441},
+    {"construct": "C0014", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 9127},
+    {"construct": "C0014", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 9233},
+    {"construct": "C0014", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 14, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 9341},
+    {"construct": "C0015", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61261},
+    {"construct": "C0015", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61332},
+    {"construct": "C0015", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61403},
+    {"construct": "C0015", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 13708},
+    {"construct": "C0015", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 13867},
+    {"construct": "C0015", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 14028},
+    {"construct": "C0015", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 9526},
+    {"construct": "C0015", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 9637},
+    {"construct": "C0015", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 15, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 9749},
+    {"construct": "C0016", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61328},
+    {"construct": "C0016", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61399},
+    {"construct": "C0016", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61470},
+    {"construct": "C0016", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22999},
+    {"construct": "C0016", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23266},
+    {"construct": "C0016", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23536},
+    {"construct": "C0016", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18233},
+    {"construct": "C0016", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18445},
+    {"construct": "C0016", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 16, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18659},
+    {"construct": "C0017", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61472},
+    {"construct": "C0017", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61543},
+    {"construct": "C0017", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61614},
+    {"construct": "C0017", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23294},
+    {"construct": "C0017", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23564},
+    {"construct": "C0017", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23838},
+    {"construct": "C0017", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18467},
+    {"construct": "C0017", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18681},
+    {"construct": "C0017", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 17, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18898},
+    {"construct": "C0018", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61539},
+    {"construct": "C0018", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61610},
+    {"construct": "C0018", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61681},
+    {"construct": "C0018", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26509},
+    {"construct": "C0018", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26817},
+    {"construct": "C0018", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27129},
+    {"construct": "C0018", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21757},
+    {"construct": "C0018", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22010},
+    {"construct": "C0018", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 18, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22266},
+    {"construct": "C0019", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61611},
+    {"construct": "C0019", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61682},
+    {"construct": "C0019", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61753},
+    {"construct": "C0019", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27667},
+    {"construct": "C0019", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26024},
+    {"construct": "C0019", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26326},
+    {"construct": "C0019", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21114},
+    {"construct": "C0019", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21359},
+    {"construct": "C0019", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 19, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21607},
+    {"construct": "C0020", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60417},
+    {"construct": "C0020", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60488},
+    {"construct": "C0020", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60559},
+    {"construct": "C0020", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 39860},
+    {"construct": "C0020", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 40324},
+    {"construct": "C0020", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 40794},
+    {"construct": "C0020", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 36300},
+    {"construct": "C0020", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 36722},
+    {"construct": "C0020", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 20, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 37149},
+    {"construct": "C0021", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60633},
+    {"construct": "C0021", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60704},
+    {"construct": "C0021", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60775},
+    {"construct": "C0021", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 39180},
+    {"construct": "C0021", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 39635},
+    {"construct": "C0021", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 40097},
+    {"construct": "C0021", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 35680},
+    {"construct": "C0021", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 36095},
+    {"construct": "C0021", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 21, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 36515},
+    {"construct": "C0022", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60767},
+    {"construct": "C0022", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60838},
+    {"construct": "C0022", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60909},
+    {"construct": "C0022", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 12908},
+    {"construct": "C0022", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 12142},
+    {"construct": "C0022", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 12283},
+    {"construct": "C0022", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 8169},
+    {"construct": "C0022", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 8264},
+    {"construct": "C0022", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 22, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 8360},
+    {"construct": "C0023", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60983},
+    {"construct": "C0023", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61054},
+    {"construct": "C0023", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61125},
+    {"construct": "C0023", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 12687},
+    {"construct": "C0023", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 12835},
+    {"construct": "C0023", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 12984},
+    {"construct": "C0023", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 8636},
+    {"construct": "C0023", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 8736},
+    {"construct": "C0023", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 23, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 8217},
+    {"construct": "C0024", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61256},
+    {"construct": "C0024", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61327},
+    {"construct": "C0024", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61398},
+    {"construct": "C0024", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 35329},
+    {"construct": "C0024", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 35740},
+    {"construct": "C0024", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33617},
+    {"construct": "C0024", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 30948},
+    {"construct": "C0024", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29110},
+    {"construct": "C0024", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 24, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29448},
+    {"construct": "C0025", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61544},
+    {"construct": "C0025", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61615},
+    {"construct": "C0025", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61686},
+    {"construct": "C0025", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33697},
+    {"construct": "C0025", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 34088},
+    {"construct": "C0025", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 34484},
+    {"construct": "C0025", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29518},
+    {"construct": "C0025", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29861},
+    {"construct": "C0025", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 25, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 30208},
+    {"construct": "C0026", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 60973},
+    {"construct": "C0026", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61044},
+    {"construct": "C0026", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61115},
+    {"construct": "C0026", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56497},
+    {"construct": "C0026", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 57154},
+    {"construct": "C0026", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 57818},
+    {"construct": "C0026", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56301},
+    {"construct": "C0026", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56956},
+    {"construct": "C0026", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 26, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 57618},
+    {"construct": "C0027", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61477},
+    {"construct": "C0027", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61548},
+    {"construct": "C0027", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61619},
+    {"construct": "C0027", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56964},
+    {"construct": "C0027", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 57626},
+    {"construct": "C0027", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 58295},
+    {"construct": "C0027", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 56767},
+    {"construct": "C0027", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 57426},
+    {"construct": "C0027", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 27, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 58093},
+    {"construct": "C0028", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61184},
+    {"construct": "C0028", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61255},
+    {"construct": "C0028", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61326},
+    {"construct": "C0028", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 52168},
+    {"construct": "C0028", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 52774},
+    {"construct": "C0028", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 53387},
+    {"construct": "C0028", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 50917},
+    {"construct": "C0028", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 51509},
+    {"construct": "C0028", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 28, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 52108},
+    {"construct": "C0029", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61616},
+    {"construct": "C0029", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61687},
+    {"construct": "C0029", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61758},
+    {"construct": "C0029", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 54200},
+    {"construct": "C0029", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 54830},
+    {"construct": "C0029", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 55467},
+    {"construct": "C0029", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 52901},
+    {"construct": "C0029", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 53516},
+    {"construct": "C0029", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 29, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 50337},
+    {"construct": "C0030", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61395},
+    {"construct": "C0030", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61466},
+    {"construct": "C0030", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61537},
+    {"construct": "C0030", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 64269},
+    {"construct": "C0030", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 65016},
+    {"construct": "C0030", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 65771},
+    {"construct": "C0030", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 66030},
+    {"construct": "C0030", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 66797},
+    {"construct": "C0030", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 30, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 67573},
+    {"construct": "C0031", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61755},
+    {"construct": "C0031", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61826},
+    {"construct": "C0031", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61897},
+    {"construct": "C0031", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 63977},
+    {"construct": "C0031", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 64720},
+    {"construct": "C0031", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 65472},
+    {"construct": "C0031", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 65730},
+    {"construct": "C0031", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 66494},
+    {"construct": "C0031", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 31, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 67266},
+    {"construct": "C0032", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61606},
+    {"construct": "C0032", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61677},
+    {"construct": "C0032", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61748},
+    {"construct": "C0032", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 31017},
+    {"construct": "C0032", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 31378},
+    {"construct": "C0032", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 31742},
+    {"construct": "C0032", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26538},
+    {"construct": "C0032", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26846},
+    {"construct": "C0032", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 32, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27158},
+    {"construct": "C0033", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61894},
+    {"construct": "C0033", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61965},
+    {"construct": "C0033", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62036},
+    {"construct": "C0033", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 31817},
+    {"construct": "C0033", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 32186},
+    {"construct": "C0033", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 32560},
+    {"construct": "C0033", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27222},
+    {"construct": "C0033", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27539},
+    {"construct": "C0033", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 33, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27858},
+    {"construct": "C0034", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61817},
+    {"construct": "C0034", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61888},
+    {"construct": "C0034", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 61959},
+    {"construct": "C0034", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26354},
+    {"construct": "C0034", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26660},
+    {"construct": "C0034", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26969},
+    {"construct": "C0034", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21630},
+    {"construct": "C0034", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21881},
+    {"construct": "C0034", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 34, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 22135},
+    {"construct": "C0035", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62033},
+    {"construct": "C0035", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62104},
+    {"construct": "C0035", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62175},
+    {"construct": "C0035", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 27857},
+    {"construct": "C0035", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26202},
+    {"construct": "C0035", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 26506},
+    {"construct": "C0035", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21258},
+    {"construct": "C0035", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21505},
+    {"construct": "C0035", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 35, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 21755},
+    {"construct": "C0036", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62028},
+    {"construct": "C0036", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62099},
+    {"construct": "C0036", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62170},
+    {"construct": "C0036", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33010},
+    {"construct": "C0036", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33394},
+    {"construct": "C0036", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33781},
+    {"construct": "C0036", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 28638},
+    {"construct": "C0036", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 28970},
+    {"construct": "C0036", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 36, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29306},
+    {"construct": "C0037", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62172},
+    {"construct": "C0037", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62243},
+    {"construct": "C0037", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62314},
+    {"construct": "C0037", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33433},
+    {"construct": "C0037", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 33821},
+    {"construct": "C0037", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 34213},
+    {"construct": "C0037", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29004},
+    {"construct": "C0037", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29341},
+    {"construct": "C0037", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 37, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 29681},
+    {"construct": "C0038", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62239},
+    {"construct": "C0038", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62310},
+    {"construct": "C0038", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62381},
+    {"construct": "C0038", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23748},
+    {"construct": "C0038", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24024},
+    {"construct": "C0038", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24303},
+    {"construct": "C0038", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18958},
+    {"construct": "C0038", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 19178},
+    {"construct": "C0038", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 38, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 19401},
+    {"construct": "C0039", "locator": {"column": "R0T0", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R0T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62311},
+    {"construct": "C0039", "locator": {"column": "R1T0", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R1T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62382},
+    {"construct": "C0039", "locator": {"column": "R2T0", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R2T0", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 62453},
+    {"construct": "C0039", "locator": {"column": "R0T1", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R0T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 24785},
+    {"construct": "C0039", "locator": {"column": "R1T1", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R1T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 25073},
+    {"construct": "C0039", "locator": {"column": "R2T1", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R2T1", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 23583},
+    {"construct": "C0039", "locator": {"column": "R0T2", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R0T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 19786},
+    {"construct": "C0039", "locator": {"column": "R1T2", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R1T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18611},
+    {"construct": "C0039", "locator": {"column": "R2T2", "identity_column": "gRNA", "row": 39, "sample_column": null}, "sample": "R2T2", "source": {"path": "grape.tsv", "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"}, "state": "OBSERVED", "value": 18827}
+  ],
+  "effects": [],
+  "provenance": "Software example projected from authored synthetic TANDEM counts.",
+  "reviews": [],
+  "runs": [
+    {
+      "column_bindings": {
+        "R0T0": "R0T0",
+        "R0T1": "R0T1",
+        "R0T2": "R0T2",
+        "R1T0": "R1T0",
+        "R1T1": "R1T1",
+        "R1T2": "R1T2",
+        "R2T0": "R2T0",
+        "R2T1": "R2T1",
+        "R2T2": "R2T2"
+      },
+      "counts": {
+        "path": "grape.tsv",
+        "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"
+      },
+      "groups": {
+        "endpoint": [
+          "R0T1",
+          "R1T1",
+          "R2T1"
+        ]
+      },
+      "id": "GRAPE-V1",
+      "mapping": [
+        {
+          "canonical": [
+            "G01"
+          ],
+          "construct": "C0000",
+          "grape_identity": "G01",
+          "source_construct": "C0000"
+        },
+        {
+          "canonical": [
+            "G02"
+          ],
+          "construct": "C0001",
+          "grape_identity": "G02",
+          "source_construct": "C0001"
+        },
+        {
+          "canonical": [
+            "G03"
+          ],
+          "construct": "C0002",
+          "grape_identity": "G03",
+          "source_construct": "C0002"
+        },
+        {
+          "canonical": [
+            "G04"
+          ],
+          "construct": "C0003",
+          "grape_identity": "G04",
+          "source_construct": "C0003"
+        },
+        {
+          "canonical": [
+            "G05"
+          ],
+          "construct": "C0004",
+          "grape_identity": "G05",
+          "source_construct": "C0004"
+        },
+        {
+          "canonical": [
+            "G06"
+          ],
+          "construct": "C0005",
+          "grape_identity": "G06",
+          "source_construct": "C0005"
+        },
+        {
+          "canonical": [
+            "G07"
+          ],
+          "construct": "C0006",
+          "grape_identity": "G07",
+          "source_construct": "C0006"
+        },
+        {
+          "canonical": [
+            "NT"
+          ],
+          "construct": "C0007",
+          "grape_identity": "NT",
+          "source_construct": "C0007"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G02"
+          ],
+          "construct": "C0008",
+          "grape_identity": "G01_G02",
+          "source_construct": "C0008"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G02"
+          ],
+          "construct": "C0009",
+          "grape_identity": "G02_G01",
+          "source_construct": "C0009"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G03"
+          ],
+          "construct": "C0010",
+          "grape_identity": "G01_G03",
+          "source_construct": "C0010"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G03"
+          ],
+          "construct": "C0011",
+          "grape_identity": "G03_G01",
+          "source_construct": "C0011"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G03"
+          ],
+          "construct": "C0012",
+          "grape_identity": "G02_G03",
+          "source_construct": "C0012"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G03"
+          ],
+          "construct": "C0013",
+          "grape_identity": "G03_G02",
+          "source_construct": "C0013"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G05"
+          ],
+          "construct": "C0014",
+          "grape_identity": "G04_G05",
+          "source_construct": "C0014"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G05"
+          ],
+          "construct": "C0015",
+          "grape_identity": "G05_G04",
+          "source_construct": "C0015"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G06"
+          ],
+          "construct": "C0016",
+          "grape_identity": "G04_G06",
+          "source_construct": "C0016"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G06"
+          ],
+          "construct": "C0017",
+          "grape_identity": "G06_G04",
+          "source_construct": "C0017"
+        },
+        {
+          "canonical": [
+            "G05",
+            "G06"
+          ],
+          "construct": "C0018",
+          "grape_identity": "G05_G06",
+          "source_construct": "C0018"
+        },
+        {
+          "canonical": [
+            "G05",
+            "G06"
+          ],
+          "construct": "C0019",
+          "grape_identity": "G06_G05",
+          "source_construct": "C0019"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G04"
+          ],
+          "construct": "C0020",
+          "grape_identity": "G01_G04",
+          "source_construct": "C0020"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G04"
+          ],
+          "construct": "C0021",
+          "grape_identity": "G04_G01",
+          "source_construct": "C0021"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G05"
+          ],
+          "construct": "C0022",
+          "grape_identity": "G02_G05",
+          "source_construct": "C0022"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G05"
+          ],
+          "construct": "C0023",
+          "grape_identity": "G05_G02",
+          "source_construct": "C0023"
+        },
+        {
+          "canonical": [
+            "G03",
+            "G07"
+          ],
+          "construct": "C0024",
+          "grape_identity": "G03_G07",
+          "source_construct": "C0024"
+        },
+        {
+          "canonical": [
+            "G03",
+            "G07"
+          ],
+          "construct": "C0025",
+          "grape_identity": "G07_G03",
+          "source_construct": "C0025"
+        },
+        {
+          "canonical": [
+            "G01",
+            "NT"
+          ],
+          "construct": "C0026",
+          "grape_identity": "G01_NT",
+          "source_construct": "C0026"
+        },
+        {
+          "canonical": [
+            "G01",
+            "NT"
+          ],
+          "construct": "C0027",
+          "grape_identity": "NT_G01",
+          "source_construct": "C0027"
+        },
+        {
+          "canonical": [
+            "G02",
+            "NT"
+          ],
+          "construct": "C0028",
+          "grape_identity": "G02_NT",
+          "source_construct": "C0028"
+        },
+        {
+          "canonical": [
+            "G02",
+            "NT"
+          ],
+          "construct": "C0029",
+          "grape_identity": "NT_G02",
+          "source_construct": "C0029"
+        },
+        {
+          "canonical": [
+            "G03",
+            "NT"
+          ],
+          "construct": "C0030",
+          "grape_identity": "G03_NT",
+          "source_construct": "C0030"
+        },
+        {
+          "canonical": [
+            "G03",
+            "NT"
+          ],
+          "construct": "C0031",
+          "grape_identity": "NT_G03",
+          "source_construct": "C0031"
+        },
+        {
+          "canonical": [
+            "G04",
+            "NT"
+          ],
+          "construct": "C0032",
+          "grape_identity": "G04_NT",
+          "source_construct": "C0032"
+        },
+        {
+          "canonical": [
+            "G04",
+            "NT"
+          ],
+          "construct": "C0033",
+          "grape_identity": "NT_G04",
+          "source_construct": "C0033"
+        },
+        {
+          "canonical": [
+            "G05",
+            "NT"
+          ],
+          "construct": "C0034",
+          "grape_identity": "G05_NT",
+          "source_construct": "C0034"
+        },
+        {
+          "canonical": [
+            "G05",
+            "NT"
+          ],
+          "construct": "C0035",
+          "grape_identity": "NT_G05",
+          "source_construct": "C0035"
+        },
+        {
+          "canonical": [
+            "G06",
+            "NT"
+          ],
+          "construct": "C0036",
+          "grape_identity": "G06_NT",
+          "source_construct": "C0036"
+        },
+        {
+          "canonical": [
+            "G06",
+            "NT"
+          ],
+          "construct": "C0037",
+          "grape_identity": "NT_G06",
+          "source_construct": "C0037"
+        },
+        {
+          "canonical": [
+            "G07",
+            "NT"
+          ],
+          "construct": "C0038",
+          "grape_identity": "G07_NT",
+          "source_construct": "C0038"
+        },
+        {
+          "canonical": [
+            "G07",
+            "NT"
+          ],
+          "construct": "C0039",
+          "grape_identity": "NT_G07",
+          "source_construct": "C0039"
+        }
+      ],
+      "metadata": {
+        "path": "grape-v1.metadata.json",
+        "sha256": null
+      },
+      "method": "GRAPE",
+      "provenance": "Illustrative projection of the same synthetic count grid.",
+      "reference": "shared time0 three-culture controls; native NT reference centering; log2 recentered endpoint quantities",
+      "result": {
+        "path": "grape-v1.results.tsv",
+        "sha256": null
+      },
+      "sample_map": null,
+      "settings": null
+    },
+    {
+      "column_bindings": {
+        "R0T0": "R0T0",
+        "R0T1": "R0T1",
+        "R0T2": "R0T2",
+        "R1T0": "R1T0",
+        "R1T1": "R1T1",
+        "R1T2": "R1T2",
+        "R2T0": "R2T0",
+        "R2T1": "R2T1",
+        "R2T2": "R2T2"
+      },
+      "counts": {
+        "path": "grape.tsv",
+        "sha256": "af57fed7bb34e8638bfa441ccdc2caad60a995fdbe2672e8a0c72be96e5c421d"
+      },
+      "groups": {
+        "endpoint": [
+          "R0T2",
+          "R1T2",
+          "R2T2"
+        ]
+      },
+      "id": "GRAPE-V2",
+      "mapping": [
+        {
+          "canonical": [
+            "G01"
+          ],
+          "construct": "C0000",
+          "grape_identity": "G01",
+          "source_construct": "C0000"
+        },
+        {
+          "canonical": [
+            "G02"
+          ],
+          "construct": "C0001",
+          "grape_identity": "G02",
+          "source_construct": "C0001"
+        },
+        {
+          "canonical": [
+            "G03"
+          ],
+          "construct": "C0002",
+          "grape_identity": "G03",
+          "source_construct": "C0002"
+        },
+        {
+          "canonical": [
+            "G04"
+          ],
+          "construct": "C0003",
+          "grape_identity": "G04",
+          "source_construct": "C0003"
+        },
+        {
+          "canonical": [
+            "G05"
+          ],
+          "construct": "C0004",
+          "grape_identity": "G05",
+          "source_construct": "C0004"
+        },
+        {
+          "canonical": [
+            "G06"
+          ],
+          "construct": "C0005",
+          "grape_identity": "G06",
+          "source_construct": "C0005"
+        },
+        {
+          "canonical": [
+            "G07"
+          ],
+          "construct": "C0006",
+          "grape_identity": "G07",
+          "source_construct": "C0006"
+        },
+        {
+          "canonical": [
+            "NT"
+          ],
+          "construct": "C0007",
+          "grape_identity": "NT",
+          "source_construct": "C0007"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G02"
+          ],
+          "construct": "C0008",
+          "grape_identity": "G01_G02",
+          "source_construct": "C0008"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G02"
+          ],
+          "construct": "C0009",
+          "grape_identity": "G02_G01",
+          "source_construct": "C0009"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G03"
+          ],
+          "construct": "C0010",
+          "grape_identity": "G01_G03",
+          "source_construct": "C0010"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G03"
+          ],
+          "construct": "C0011",
+          "grape_identity": "G03_G01",
+          "source_construct": "C0011"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G03"
+          ],
+          "construct": "C0012",
+          "grape_identity": "G02_G03",
+          "source_construct": "C0012"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G03"
+          ],
+          "construct": "C0013",
+          "grape_identity": "G03_G02",
+          "source_construct": "C0013"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G05"
+          ],
+          "construct": "C0014",
+          "grape_identity": "G04_G05",
+          "source_construct": "C0014"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G05"
+          ],
+          "construct": "C0015",
+          "grape_identity": "G05_G04",
+          "source_construct": "C0015"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G06"
+          ],
+          "construct": "C0016",
+          "grape_identity": "G04_G06",
+          "source_construct": "C0016"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G06"
+          ],
+          "construct": "C0017",
+          "grape_identity": "G06_G04",
+          "source_construct": "C0017"
+        },
+        {
+          "canonical": [
+            "G05",
+            "G06"
+          ],
+          "construct": "C0018",
+          "grape_identity": "G05_G06",
+          "source_construct": "C0018"
+        },
+        {
+          "canonical": [
+            "G05",
+            "G06"
+          ],
+          "construct": "C0019",
+          "grape_identity": "G06_G05",
+          "source_construct": "C0019"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G04"
+          ],
+          "construct": "C0020",
+          "grape_identity": "G01_G04",
+          "source_construct": "C0020"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G04"
+          ],
+          "construct": "C0021",
+          "grape_identity": "G04_G01",
+          "source_construct": "C0021"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G05"
+          ],
+          "construct": "C0022",
+          "grape_identity": "G02_G05",
+          "source_construct": "C0022"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G05"
+          ],
+          "construct": "C0023",
+          "grape_identity": "G05_G02",
+          "source_construct": "C0023"
+        },
+        {
+          "canonical": [
+            "G03",
+            "G07"
+          ],
+          "construct": "C0024",
+          "grape_identity": "G03_G07",
+          "source_construct": "C0024"
+        },
+        {
+          "canonical": [
+            "G03",
+            "G07"
+          ],
+          "construct": "C0025",
+          "grape_identity": "G07_G03",
+          "source_construct": "C0025"
+        },
+        {
+          "canonical": [
+            "G01",
+            "NT"
+          ],
+          "construct": "C0026",
+          "grape_identity": "G01_NT",
+          "source_construct": "C0026"
+        },
+        {
+          "canonical": [
+            "G01",
+            "NT"
+          ],
+          "construct": "C0027",
+          "grape_identity": "NT_G01",
+          "source_construct": "C0027"
+        },
+        {
+          "canonical": [
+            "G02",
+            "NT"
+          ],
+          "construct": "C0028",
+          "grape_identity": "G02_NT",
+          "source_construct": "C0028"
+        },
+        {
+          "canonical": [
+            "G02",
+            "NT"
+          ],
+          "construct": "C0029",
+          "grape_identity": "NT_G02",
+          "source_construct": "C0029"
+        },
+        {
+          "canonical": [
+            "G03",
+            "NT"
+          ],
+          "construct": "C0030",
+          "grape_identity": "G03_NT",
+          "source_construct": "C0030"
+        },
+        {
+          "canonical": [
+            "G03",
+            "NT"
+          ],
+          "construct": "C0031",
+          "grape_identity": "NT_G03",
+          "source_construct": "C0031"
+        },
+        {
+          "canonical": [
+            "G04",
+            "NT"
+          ],
+          "construct": "C0032",
+          "grape_identity": "G04_NT",
+          "source_construct": "C0032"
+        },
+        {
+          "canonical": [
+            "G04",
+            "NT"
+          ],
+          "construct": "C0033",
+          "grape_identity": "NT_G04",
+          "source_construct": "C0033"
+        },
+        {
+          "canonical": [
+            "G05",
+            "NT"
+          ],
+          "construct": "C0034",
+          "grape_identity": "G05_NT",
+          "source_construct": "C0034"
+        },
+        {
+          "canonical": [
+            "G05",
+            "NT"
+          ],
+          "construct": "C0035",
+          "grape_identity": "NT_G05",
+          "source_construct": "C0035"
+        },
+        {
+          "canonical": [
+            "G06",
+            "NT"
+          ],
+          "construct": "C0036",
+          "grape_identity": "G06_NT",
+          "source_construct": "C0036"
+        },
+        {
+          "canonical": [
+            "G06",
+            "NT"
+          ],
+          "construct": "C0037",
+          "grape_identity": "NT_G06",
+          "source_construct": "C0037"
+        },
+        {
+          "canonical": [
+            "G07",
+            "NT"
+          ],
+          "construct": "C0038",
+          "grape_identity": "G07_NT",
+          "source_construct": "C0038"
+        },
+        {
+          "canonical": [
+            "G07",
+            "NT"
+          ],
+          "construct": "C0039",
+          "grape_identity": "NT_G07",
+          "source_construct": "C0039"
+        }
+      ],
+      "metadata": {
+        "path": "grape-v2.metadata.json",
+        "sha256": null
+      },
+      "method": "GRAPE",
+      "provenance": "Illustrative projection of the same synthetic count grid.",
+      "reference": "shared time0 three-culture controls; native NT reference centering; log2 recentered endpoint quantities",
+      "result": {
+        "path": "grape-v2.results.tsv",
+        "sha256": null
+      },
+      "sample_map": null,
+      "settings": null
+    },
+    {
+      "column_bindings": {
+        "R0T0": "R0T0",
+        "R0T1": "R0T1",
+        "R0T2": "R0T2",
+        "R1T0": "R1T0",
+        "R1T1": "R1T1",
+        "R1T2": "R1T2",
+        "R2T0": "R2T0",
+        "R2T1": "R2T1",
+        "R2T2": "R2T2"
+      },
+      "counts": {
+        "path": "gemini.tsv",
+        "sha256": "c3cd94725e81ac16276a25553863b93d6973d79a3f159d67e92ea1565caea929"
+      },
+      "groups": {
+        "V1": [
+          "R0T1",
+          "R1T1",
+          "R2T1"
+        ],
+        "V2": [
+          "R0T2",
+          "R1T2",
+          "R2T2"
+        ]
+      },
+      "id": "GEMINI",
+      "mapping": [
+        {
+          "canonical": [
+            "G01"
+          ],
+          "construct": "C0000",
+          "grape_identity": "G01",
+          "source_construct": "G01a1;G01a1"
+        },
+        {
+          "canonical": [
+            "G02"
+          ],
+          "construct": "C0001",
+          "grape_identity": "G02",
+          "source_construct": "G02a1;G02a1"
+        },
+        {
+          "canonical": [
+            "G03"
+          ],
+          "construct": "C0002",
+          "grape_identity": "G03",
+          "source_construct": "G03a1;G03a1"
+        },
+        {
+          "canonical": [
+            "G04"
+          ],
+          "construct": "C0003",
+          "grape_identity": "G04",
+          "source_construct": "G04a1;G04a1"
+        },
+        {
+          "canonical": [
+            "G05"
+          ],
+          "construct": "C0004",
+          "grape_identity": "G05",
+          "source_construct": "G05a1;G05a1"
+        },
+        {
+          "canonical": [
+            "G06"
+          ],
+          "construct": "C0005",
+          "grape_identity": "G06",
+          "source_construct": "G06a1;G06a1"
+        },
+        {
+          "canonical": [
+            "G07"
+          ],
+          "construct": "C0006",
+          "grape_identity": "G07",
+          "source_construct": "G07a1;G07a1"
+        },
+        {
+          "canonical": [
+            "NT"
+          ],
+          "construct": "C0007",
+          "grape_identity": "NT",
+          "source_construct": "NTa1;NTa1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G02"
+          ],
+          "construct": "C0008",
+          "grape_identity": "G01_G02",
+          "source_construct": "G01a1;G02a1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G02"
+          ],
+          "construct": "C0009",
+          "grape_identity": "G02_G01",
+          "source_construct": "G02a1;G01a1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G03"
+          ],
+          "construct": "C0010",
+          "grape_identity": "G01_G03",
+          "source_construct": "G01a1;G03a1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G03"
+          ],
+          "construct": "C0011",
+          "grape_identity": "G03_G01",
+          "source_construct": "G03a1;G01a1"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G03"
+          ],
+          "construct": "C0012",
+          "grape_identity": "G02_G03",
+          "source_construct": "G02a1;G03a1"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G03"
+          ],
+          "construct": "C0013",
+          "grape_identity": "G03_G02",
+          "source_construct": "G03a1;G02a1"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G05"
+          ],
+          "construct": "C0014",
+          "grape_identity": "G04_G05",
+          "source_construct": "G04a1;G05a1"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G05"
+          ],
+          "construct": "C0015",
+          "grape_identity": "G05_G04",
+          "source_construct": "G05a1;G04a1"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G06"
+          ],
+          "construct": "C0016",
+          "grape_identity": "G04_G06",
+          "source_construct": "G04a1;G06a1"
+        },
+        {
+          "canonical": [
+            "G04",
+            "G06"
+          ],
+          "construct": "C0017",
+          "grape_identity": "G06_G04",
+          "source_construct": "G06a1;G04a1"
+        },
+        {
+          "canonical": [
+            "G05",
+            "G06"
+          ],
+          "construct": "C0018",
+          "grape_identity": "G05_G06",
+          "source_construct": "G05a1;G06a1"
+        },
+        {
+          "canonical": [
+            "G05",
+            "G06"
+          ],
+          "construct": "C0019",
+          "grape_identity": "G06_G05",
+          "source_construct": "G06a1;G05a1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G04"
+          ],
+          "construct": "C0020",
+          "grape_identity": "G01_G04",
+          "source_construct": "G01a1;G04a1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "G04"
+          ],
+          "construct": "C0021",
+          "grape_identity": "G04_G01",
+          "source_construct": "G04a1;G01a1"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G05"
+          ],
+          "construct": "C0022",
+          "grape_identity": "G02_G05",
+          "source_construct": "G02a1;G05a1"
+        },
+        {
+          "canonical": [
+            "G02",
+            "G05"
+          ],
+          "construct": "C0023",
+          "grape_identity": "G05_G02",
+          "source_construct": "G05a1;G02a1"
+        },
+        {
+          "canonical": [
+            "G03",
+            "G07"
+          ],
+          "construct": "C0024",
+          "grape_identity": "G03_G07",
+          "source_construct": "G03a1;G07a1"
+        },
+        {
+          "canonical": [
+            "G03",
+            "G07"
+          ],
+          "construct": "C0025",
+          "grape_identity": "G07_G03",
+          "source_construct": "G07a1;G03a1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "NT"
+          ],
+          "construct": "C0026",
+          "grape_identity": "G01_NT",
+          "source_construct": "G01a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G01",
+            "NT"
+          ],
+          "construct": "C0027",
+          "grape_identity": "NT_G01",
+          "source_construct": "NTa1;G01a1"
+        },
+        {
+          "canonical": [
+            "G02",
+            "NT"
+          ],
+          "construct": "C0028",
+          "grape_identity": "G02_NT",
+          "source_construct": "G02a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G02",
+            "NT"
+          ],
+          "construct": "C0029",
+          "grape_identity": "NT_G02",
+          "source_construct": "NTa1;G02a1"
+        },
+        {
+          "canonical": [
+            "G03",
+            "NT"
+          ],
+          "construct": "C0030",
+          "grape_identity": "G03_NT",
+          "source_construct": "G03a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G03",
+            "NT"
+          ],
+          "construct": "C0031",
+          "grape_identity": "NT_G03",
+          "source_construct": "NTa1;G03a1"
+        },
+        {
+          "canonical": [
+            "G04",
+            "NT"
+          ],
+          "construct": "C0032",
+          "grape_identity": "G04_NT",
+          "source_construct": "G04a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G04",
+            "NT"
+          ],
+          "construct": "C0033",
+          "grape_identity": "NT_G04",
+          "source_construct": "NTa1;G04a1"
+        },
+        {
+          "canonical": [
+            "G05",
+            "NT"
+          ],
+          "construct": "C0034",
+          "grape_identity": "G05_NT",
+          "source_construct": "G05a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G05",
+            "NT"
+          ],
+          "construct": "C0035",
+          "grape_identity": "NT_G05",
+          "source_construct": "NTa1;G05a1"
+        },
+        {
+          "canonical": [
+            "G06",
+            "NT"
+          ],
+          "construct": "C0036",
+          "grape_identity": "G06_NT",
+          "source_construct": "G06a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G06",
+            "NT"
+          ],
+          "construct": "C0037",
+          "grape_identity": "NT_G06",
+          "source_construct": "NTa1;G06a1"
+        },
+        {
+          "canonical": [
+            "G07",
+            "NT"
+          ],
+          "construct": "C0038",
+          "grape_identity": "G07_NT",
+          "source_construct": "G07a1;NTa1"
+        },
+        {
+          "canonical": [
+            "G07",
+            "NT"
+          ],
+          "construct": "C0039",
+          "grape_identity": "NT_G07",
+          "source_construct": "NTa1;G07a1"
+        }
+      ],
+      "metadata": null,
+      "method": "GEMINI",
+      "provenance": "Illustrative projection of the same synthetic count grid.",
+      "reference": "shared three-culture time0 ETP pool; normalize true, constant32 native settings; canonical latent effects/scores separate from GRAPE",
+      "result": {
+        "path": "gemini.json",
+        "sha256": null
+      },
+      "sample_map": {
+        "path": "gemini-samples.tsv",
+        "sha256": "f6352c972c0c469a2cc7d0e3a55dabef923290d9f87572f54e7c894fd138c1c7"
+      },
+      "settings": {
+        "path": "gemini-settings.json",
+        "sha256": "a9c42f2d19621428e3b1b60b356cb5bb80395b50a7a33d760f195ab0743e7803"
+      }
+    }
+  ],
+  "samples": [
+    {
+      "aliquot": "R0T0",
+      "baseline": "R0T0",
+      "condition": "synthetic-engineering",
+      "culture": "R0",
+      "id": "R0T0",
+      "lineage": "synthetic-lineage-R0",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 0,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R1T0",
+      "baseline": "R1T0",
+      "condition": "synthetic-engineering",
+      "culture": "R1",
+      "id": "R1T0",
+      "lineage": "synthetic-lineage-R1",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 0,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R2T0",
+      "baseline": "R2T0",
+      "condition": "synthetic-engineering",
+      "culture": "R2",
+      "id": "R2T0",
+      "lineage": "synthetic-lineage-R2",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 0,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R0T1",
+      "baseline": "R0T0",
+      "condition": "synthetic-engineering",
+      "culture": "R0",
+      "id": "R0T1",
+      "lineage": "synthetic-lineage-R0",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 1,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R1T1",
+      "baseline": "R1T0",
+      "condition": "synthetic-engineering",
+      "culture": "R1",
+      "id": "R1T1",
+      "lineage": "synthetic-lineage-R1",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 1,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R2T1",
+      "baseline": "R2T0",
+      "condition": "synthetic-engineering",
+      "culture": "R2",
+      "id": "R2T1",
+      "lineage": "synthetic-lineage-R2",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 1,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R0T2",
+      "baseline": "R0T0",
+      "condition": "synthetic-engineering",
+      "culture": "R0",
+      "id": "R0T2",
+      "lineage": "synthetic-lineage-R0",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 2,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R1T2",
+      "baseline": "R1T0",
+      "condition": "synthetic-engineering",
+      "culture": "R1",
+      "id": "R1T2",
+      "lineage": "synthetic-lineage-R1",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 2,
+      "unit": "day"
+    },
+    {
+      "aliquot": "R2T2",
+      "baseline": "R2T0",
+      "condition": "synthetic-engineering",
+      "culture": "R2",
+      "id": "R2T2",
+      "lineage": "synthetic-lineage-R2",
+      "provenance": "Synthetic example with one baseline and two visits.",
+      "reference": "shared pooled time0: R0T0,R1T0,R2T0",
+      "time": 2,
+      "unit": "day"
+    }
+  ],
+  "schema": "tandem-observed-report-input-1",
+  "study": "Three synthetic cultures at baseline and days 1 and 2",
+  "time_unit": "day"
+}

@@ -1,0 +1,4 @@
+First-party TANDEM: MIT OR Apache-2.0; see root LICENSE-MIT and LICENSE-APACHE.
+GRAPE MIT, GEMINI BSD3, NumPy-derived ordering BSD3; original notices retained under notices/.
+Python vendor source keeps its original licenses in dist-info. The pinned rpds-py native dependency is installed separately using requirements.txt; it is not a temporal or experimental component.
+No external real dataset, reference implementation, hidden truth, local GELSD provider or research qualification payload is licensed or redistributed here.

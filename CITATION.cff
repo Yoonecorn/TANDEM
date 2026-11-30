@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite TANDEM and record the Git commit used in your analysis. See docs/TANDEM-Manuscript.pdf for methods and upstream references."
+title: TANDEM
+type: software
+authors:
+  - name: TANDEM contributors
+repository-code: "https://github.com/Yoonecorn/TANDEM"
+keywords:
+  - CRISPR
+  - genetic interactions
+  - reproducibility

@@ -1,0 +1,1 @@
+SYNTHETIC / ILLUSTRATIVE SOFTWARE EXAMPLE. Six-row native-removal correctness fixture. Ordered-guide identifiers and day labels are authored, not experimental records. C reference; A_B must be removed, A_C/B_C retained. No performance or biological claim.

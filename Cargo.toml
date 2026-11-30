@@ -1,0 +1,14 @@
+[workspace]
+members = ["crates/tandem-core", "crates/tandem-grape", "crates/tandem-cli", "crates/tandem-gemini"]
+resolver = "3"
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.89"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+tandem-core = { path = "crates/tandem-core" }
+tandem-grape = { path = "crates/tandem-grape" }

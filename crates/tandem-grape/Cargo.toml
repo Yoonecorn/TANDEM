@@ -1,0 +1,20 @@
+[package]
+name = "tandem-grape"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "(MIT OR Apache-2.0) AND MIT AND BSD-3-Clause"
+
+[dependencies]
+tandem-core.workspace = true
+nalgebra = { version = "=0.35.0", default-features = false, features = ["alloc", "libm"] }
+
+libm = { version = "=0.2.16", default-features = false }
+
+[dev-dependencies]
+serde_json = { version = "=1.0.145", default-features = false, features = ["std"] }
+
+[features]
+default = []
+
