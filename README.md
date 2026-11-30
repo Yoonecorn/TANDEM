@@ -7,7 +7,7 @@ complementary genetic-interaction analyses from GRAPE
 and GEMINI while preserving source provenance,
 biological identities, and method-specific results.
 
-**[User Manual](docs/USER-MANUAL.md)** · **[Scientific Manuscript (PDF)](docs/TANDEM-Manuscript.pdf)**
+**[User Manual](docs/USER-MANUAL.md)** | **[Scientific Manuscript (PDF)](docs/TANDEM-Manuscript.pdf)**
 
 ## Key features
 
