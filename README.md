@@ -19,10 +19,10 @@ biological identities, and method-specific results.
 
 Start with a count table, the identities and positions of both guides in each construct, and a sample map. GRAPE and GEMINI can use the same selected counts, with each method applying its own processing.
 
-| Component | What it does |
-| --- | --- |
-| **GRAPE** | Fits an additive expectation and reports how the observed response differs from it. It retains target order when reporting a pair. |
-| **GEMINI** | Models gene effects and guide-related variation. It uses one canonical gene-pair identity for both target orders. |
+| Component           | What it does |
+| ------------------- | ------------ |
+| **GRAPE**           | Fits an additive expectation and reports how the observed response differs from it. It retains target order when reporting a pair. |
+| **GEMINI**          | Models gene effects and guide-related variation. It uses one canonical gene-pair identity for both target orders. |
 | **TANDEM reporter** | Links each method's results to the source observations and preserves its scores, statistical fields, and result states alongside its method name. It can also report observed counts alone. |
 
 ## Quick Start
