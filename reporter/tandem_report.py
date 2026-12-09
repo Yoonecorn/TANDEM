@@ -9,6 +9,7 @@ import io
 import json
 import math
 import platform
+import re
 import sys
 from pathlib import Path
 sys.dont_write_bytecode = True
@@ -21,6 +22,7 @@ VERSION = 'tandem-report-1'
 GRAPE = 'pair_id first_target second_target fc_obs fc_exp initial_GI_raw GI_raw dLFC std GI_Zscore Pval_synth Padj_synth Pval_supp Padj_supp'.split()
 STATES = {'OBSERVED','MISSING','CENSORED','FILTERED','REMOVED','NONCONVERGED','FORCED','UNAVAILABLE','UNIDENTIFIABLE','INVALID','NOT_ASSESSED','NOT_REQUESTED','FAILED','MASKED'}
 NOTICE = 'DESCRIPTIVE ONLY | Temporal estimator EXPERIMENTAL_DISABLED_BY_DEFAULT | P01/P02 BLOCKED | warnings not calibrated'
+NUMERIC_TOKEN = re.compile(r'[+-]?(?:(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?|inf(?:inity)?|s?nan\d*)', re.IGNORECASE)
 
 def need(ok, msg):
     if not ok: raise ValueError(msg)
@@ -39,14 +41,17 @@ def pairs(items):
         need(k not in d, 'duplicate JSON key '+k); d[k]=v
     return d
 
-def load(p):
+def parse_json(data):
     def bad(v): raise ValueError('invalid JSON number '+v)
-    x=json.loads(Path(p).read_text(), object_pairs_hook=pairs, parse_constant=bad)
+    x=json.loads(data.decode('utf-8'), object_pairs_hook=pairs, parse_constant=bad)
     gemini_semantics.reject_nonfinite_tree(x)
     return x
 
-def tsv(p):
-    with Path(p).open(newline='') as f:
+def load(p):
+    return parse_json(Path(p).read_bytes())
+
+def tsv(data):
+    with io.StringIO(data.decode('utf-8'), newline='') as f:
         r=csv.DictReader(f, delimiter='\t'); names=r.fieldnames
         need(names and len(names)==len(set(names)), 'duplicate/missing table header')
         rows=list(r)
@@ -60,7 +65,9 @@ def write_tsv(p, rows, fields):
     p.write_text(s.getvalue())
 
 def build(manifest):
-    path=Path(manifest).resolve(); m=load(path)
+    path=Path(manifest).resolve()
+    manifest_bytes=path.read_bytes()
+    m=parse_json(manifest_bytes)
     keys(m, ['schema','study','time_unit','constructs','samples','counts','runs','effects','reviews','provenance'])
     need(m['schema']=='tandem-observed-report-input-1', 'unsupported input schema')
     need(m['time_unit'] in ['hour','day'], 'explicit supported time unit required')
@@ -85,18 +92,21 @@ def build(manifest):
         need(s['baseline'] in samples, 'missing baseline')
         b=samples[s['baseline']]
         need(b['time']<=s['time'] and b['culture']==s['culture'] and b['lineage']==s['lineage'] and b['condition']==s['condition'], 'incompatible baseline')
-    dependencies={str(path):digest(path)}
+    dependencies={str(path):hashlib.sha256(manifest_bytes).hexdigest()}
+    snapshots={path:manifest_bytes}
     def source(ref):
         keys(ref,['path','sha256']);p=(path.parent/ref['path']).resolve()
-        need(digest(p)==ref['sha256'], 'source hash mismatch: '+str(p));dependencies[str(p)]=ref['sha256'];return p
-    # Cache only successful complete TSV parses within this one build. source()
-    # still validates every reference and re-hashes each file before any lookup.
+        if p not in snapshots:
+            snapshots[p]=p.read_bytes()
+            dependencies[str(p)]=hashlib.sha256(snapshots[p]).hexdigest()
+        need(dependencies[str(p)]==ref['sha256'], 'source hash mismatch: '+str(p))
+        return p
+    # Parse the bytes that were hashed, and check every declared digest.
     table_cache={}
     def read_table(p):
-        key=(str(p),dependencies[str(p)])
-        if key not in table_cache:
-            table_cache[key]=tsv(p)
-        return table_cache[key]
+        if p not in table_cache:
+            table_cache[p]=tsv(snapshots[p])
+        return table_cache[p]
     values=[];warnings=[];native=[];crosswalk=[]
     def warning(subject, state, reason, provenance):
         warnings.append(dict(schema=VERSION,subject=subject,state=state,reason=reason,provenance=provenance,notice=NOTICE))
@@ -111,11 +121,12 @@ def build(manifest):
         display_lineage='aggregate:'+','.join(sorted({samples[i]['lineage'] for i in ag})) if pooled else s['lineage']
         display_baseline='aggregate:'+','.join(sorted({samples[i]['baseline'] for i in ag})) if pooled else s['baseline']
         values.append(dict(schema=VERSION,method=method,field=field,identity=identity,sample=display_sample,time=s['time'],time_unit=s['unit'],culture=display_culture,lineage=display_lineage,baseline=display_baseline,value=value,state=state,unit=unit,scale=scale,reference=reference,profile=profile,aggregation=aggregation,source=locator,details=detail,notice=NOTICE))
-    census=set()
+    counts_by_key={}
     for r in m['counts']:
         keys(r,['construct','sample','value','state','source','locator'])
         need(r['construct'] in cids and r['sample'] in samples,'unknown count identity')
-        key=(r['construct'],r['sample']);need(key not in census,'duplicate count');census.add(key)
+        key=(r['construct'],r['sample']);need(key not in counts_by_key,'duplicate count')
+        counts_by_key[key]=r
         p=source(r['source']);_,rr=read_table(p)
         keys(r['locator'],['row','column','identity_column','sample_column']);idx=r['locator']['row'];col=r['locator']['column']
         need(type(idx) is int and 0<=idx<len(rr) and col in rr[idx], 'invalid count locator')
@@ -123,12 +134,12 @@ def build(manifest):
         need(rr[idx].get(r['locator']['identity_column']) in [r['construct']]+cids[r['construct']]['aliases'],'count row identity mismatch')
         need((r['locator']['sample_column'] is None and col==r['sample']) or rr[idx].get(r['locator']['sample_column'])==r['sample'],'count sample identity mismatch')
         if r['state']=='OBSERVED':
-            need(type(r['value']) is int and r['value']>=0 and token.isdigit() and int(token)==r['value'],'count token/value mismatch')
+            need(type(r['value']) is int and r['value']>=0 and token.isdecimal() and int(token)==r['value'],'count token/value mismatch')
         else:
             need(r['value'] is None and r['state'] in STATES-{'OBSERVED','FORCED','NONCONVERGED'},'invalid count state')
-            need(not token.isdigit() and rr[idx].get('status','').upper()==r['state'],'source does not support declared nonobserved count state')
+            need(NUMERIC_TOKEN.fullmatch(token.strip().replace('_','')) is None and rr[idx].get('status','').upper()==r['state'],'source does not support declared nonobserved count state')
         record('OBSERVED','count',r['construct'],r['sample'],r['value'],r['state'],'reads','integer',samples[r['sample']]['reference'],'supplied observed counts','construct',str(p)+'#'+dumps(r['locator']).strip(),{'original_token':token})
-    need(census=={(c,s) for c in cids for s in samples},'incomplete planned count/state census')
+    need(len(counts_by_key)==len(cids)*len(samples),'incomplete planned count/state census')
     unique([r['id'] for r in m['runs']], 'duplicate run')
     for run in sorted(m['runs'],key=lambda r:r['id']):
         keys(run,['id','method','result','metadata','counts','sample_map','settings','groups','mapping','column_bindings','reference','provenance'])
@@ -143,6 +154,7 @@ def build(manifest):
         bindings=run['column_bindings'];need(all(v in samples for v in bindings.values()),'unknown native sample binding');unique(list(bindings.values()),'duplicate native sample binding')
         run['groups']={k:sorted(v) for k,v in run['groups'].items()}
         mapping=run['mapping'];unique([r['source_construct'] for r in mapping],'duplicate source construct mapping')
+        mapping_by_source={r['source_construct']:r for r in mapping}
         for r in mapping:
             keys(r,['source_construct','construct','grape_identity','canonical'])
             need(r['construct'] in cids, 'mapping identity absent')
@@ -150,10 +162,10 @@ def build(manifest):
             need(isinstance(r['canonical'],list) and len(r['canonical']) in [1,2],'explicit canonical identity required')
         if run['method']=='GRAPE':
             need(run['sample_map'] is None and run['settings'] is None,'GRAPE does not accept GEMINI inputs')
-            md=load(source(run['metadata']));keys(md,load(HERE/'grape-metadata-keys.json'));need(md['output_schema_version']=='tandem-grape-1','unknown GRAPE schema')
+            md=parse_json(snapshots[source(run['metadata'])]);keys(md,load(HERE/'grape-metadata-keys.json'));need(md['output_schema_version']=='tandem-grape-1','unknown GRAPE schema')
             need(md['behavior']=='safe' and md['tie_order_policy']=='stable_source_order','unsupported GRAPE profile')
             for fit in ['initial_regression','final_regression']:need(md[fit]['solver_backend']=='pure_rust_svd','unsupported GRAPE provider')
-            need(md['result_sha256']==digest(result) and md['input']['sha256']==digest(countpath) and md['input']['bytes']==countpath.stat().st_size,'GRAPE binding mismatch')
+            need(md['result_sha256']==dependencies[str(result)] and md['input']['sha256']==dependencies[str(countpath)] and md['input']['bytes']==len(snapshots[countpath]),'GRAPE binding mismatch')
             header,rows=read_table(result);need(header==GRAPE,'unknown GRAPE columns');unique([r['pair_id'] for r in rows],'duplicate GRAPE result')
             need(len(rows)==md['final_row_count'] and [r['pair_id'] for r in rows]==md['result_order'],'GRAPE result census/order mismatch')
             need(set(md['retained_pair_ids'])=={r['pair_id'] for r in rows} and not set(md['removed_pair_ids'])&set(md['retained_pair_ids']),'GRAPE filter mismatch')
@@ -167,7 +179,7 @@ def build(manifest):
             for col in md['control_samples']+md['treatment_samples']:need(col in ch,'missing native count column')
             prov={r['pair_or_single_id']:r for r in md['row_provenance']};unique([r['pair_or_single_id'] for r in md['row_provenance']],'duplicate GRAPE provenance')
             for row in cr:
-                r=next(x for x in mapping if x['source_construct']==row['gRNA']);c=cids[r['construct']]
+                r=mapping_by_source[row['gRNA']];c=cids[r['construct']]
                 need(row['GENE']==r['grape_identity'] and row['gRNA'] in prov[r['grape_identity']]['construct_ids'],'GRAPE source identity mismatch')
                 expected=prov[r['grape_identity']]['ordered_targets']
                 need(expected==[c['target_a'],c['target_b']] or (len(expected)==1 and c['target_a']==c['target_b']==expected[0]),'GRAPE ordered meaning mismatch')
@@ -181,8 +193,9 @@ def build(manifest):
                 targets=prov[item['grape_identity']]['ordered_targets']
                 if len(set(targets))==1:warning(run['id']+':'+item['construct'],'NOT_REQUESTED','GRAPE singleton or same-target control; not an exported ordered pair. Original native provenance retained.',str(countpath))
             need(planned==set(md['retained_pair_ids'])|set(md['removed_pair_ids']),'GRAPE planned result census mismatch')
+            rows_by_pair={r['pair_id']:r for r in rows}
             for pid in sorted(planned):
-                row=next((r for r in rows if r['pair_id']==pid),None)
+                row=rows_by_pair.get(pid)
                 for field in GRAPE[3:]:
                     value=None if row is None else float(row[field]);need(value is None or finite(value),'invalid GRAPE value')
                     if field=='std':need(value is None or value>=0,'invalid GRAPE std')
@@ -193,7 +206,7 @@ def build(manifest):
             native.append({'run':run['id'],'metadata':md})
         else:
             need(run['metadata'] is None,'GEMINI metadata is embedded')
-            d=load(result);schema=load(HERE/'gemini-standard.schema.json');Draft202012Validator(schema).validate(d);gemini_semantics.standard(d,False)
+            d=parse_json(snapshots[result]);schema=load(HERE/'gemini-standard.schema.json');Draft202012Validator(schema).validate(d);gemini_semantics.standard(d,False)
             md=d['metadata']
             accepted_ordering = {
                 'system_ICU_78.1_root': 'qualified local macOS ARM64 ICU78.1; no cross-platform claim',
@@ -201,7 +214,7 @@ def build(manifest):
             }
             need(accepted_ordering[md['ordering_provider']] == md['platform_scope'], 'incoherent GEMINI ordering provenance')
             sm=source(run['sample_map']);settings=source(run['settings'])
-            need(md['counts_input_sha256']==digest(countpath) and md['sample_map_input_sha256']==digest(sm) and md['configuration_file_sha256']==digest(settings),'GEMINI source binding mismatch')
+            need(md['counts_input_sha256']==dependencies[str(countpath)] and md['sample_map_input_sha256']==dependencies[str(sm)] and md['configuration_file_sha256']==dependencies[str(settings)],'GEMINI source binding mismatch')
             need(md['prior_profile'] is None,'explicit vector-prior profile outside this bounded package')
             need(ch[:5]==['construct','guide_a','guide_b','target_a','target_b'],'unknown GEMINI count schema')
             sh,sr=read_table(sm);need(sh==['column','sample','tp'],'unknown GEMINI sample map')
@@ -210,7 +223,7 @@ def build(manifest):
             need(len(cr)==md['input_rows']==len(mapping) and {r['construct'] for r in cr}=={r['source_construct'] for r in mapping},'GEMINI input census mismatch')
             filtered=0;expected=set()
             for row in cr:
-                r=next(x for x in mapping if x['source_construct']==row['construct']);c=cids[r['construct']]
+                r=mapping_by_source[row['construct']];c=cids[r['construct']]
                 need([row[k] for k in ['guide_a','guide_b','target_a','target_b']]==[c[k] for k in ['guide_a','guide_b','target_a','target_b']],'GEMINI original ordered identity mismatch')
                 need(row['construct']==row['guide_a']+';'+row['guide_b'],'GEMINI construct identity mismatch')
                 need(set(r['canonical'])=={c['target_a'],c['target_b']},'canonical mapping mismatch')
@@ -221,7 +234,10 @@ def build(manifest):
             need(filtered==md['same_target_filtered'],'same-target census mismatch')
             groups=run['groups']
             late={r['sample'] for r in sr if r['tp']=='LTP'};need(set(groups)==late,'GEMINI explicit LTP group/time mapping mismatch')
-            if d['status']=='success':need(set(d['samples'])==late and {r['pair'] for r in d['pairs']}==expected,'GEMINI planned pair/sample census mismatch')
+            pairs_by_id={}
+            if d['status']=='success':
+                pairs_by_id={r['pair']:r for r in d['pairs']}
+                need(set(d['samples'])==late and set(pairs_by_id)==expected,'GEMINI planned pair/sample census mismatch')
             conv=d['convergence'];warning(run['id'], 'NONCONVERGED' if d['status']=='error' else 'FORCED' if conv['force_results'] else 'OBSERVED',dumps(conv).strip(),str(result))
             for sample,sids in sorted(groups.items()):
                 need(set(sids)=={bindings[r['column']] for r in sr if r['tp']=='LTP' and r['sample']==sample},'GEMINI sample aggregation mismatch')
@@ -234,7 +250,7 @@ def build(manifest):
                 for pid in sorted(expected):
                     if d['status']=='error':
                         record('GEMINI','effect_mean',pid,sids[0],None,'NONCONVERGED','latent effect','method-native',run['reference'],md['cavi_profile'],sorted(sids),str(result),d['error']);continue
-                    idx=d['samples'].index(sample);row=next(r for r in d['pairs'] if r['pair']==pid)
+                    row=pairs_by_id[pid]
                     fields={'effect_mean':row['effect_mean'][idx],'effect_sd':row['effect_sd'][idx]}
                     fields.update({k:v[idx] for k,v in row['scores'].items()})
                     fields.update({k:v[idx] for k,v in row.get('significance',{}).items()})
@@ -243,9 +259,9 @@ def build(manifest):
                         record('GEMINI',field,pid,sids[0],value,state,'probability' if field.startswith(('pvalue','fdr')) else 'latent effect' if field.startswith('effect') else 'GEMINI '+field+' score','method-native',run['reference'],md['cavi_profile'],sorted(sids),str(result)+'#/pairs/'+pid+'/'+field,{'canonical':row['genes'],'run':run['id'],'convergence':conv,'significance':'NOT_REQUESTED' if 'significance' not in row else 'deterministic_two_normal_v1'})
             native.append({'run':run['id'],'result':d})
         for row in cr:
-            item=next(x for x in mapping if x['source_construct']==(row['gRNA'] if run['method']=='GRAPE' else row['construct']))
+            item=mapping_by_source[row['gRNA'] if run['method']=='GRAPE' else row['construct']]
             for col,sid in bindings.items():
-                obs=next(x for x in m['counts'] if x['construct']==item['construct'] and x['sample']==sid)
+                obs=counts_by_key[item['construct'],sid]
                 need(obs['state']=='OBSERVED' and obs['value']==int(row[col]),'native/observed count or state disagreement')
             for col in (ch[2:] if run['method']=='GRAPE' else ch[5:]):need(row[col].isdigit() and int(row[col])<=10**9,'invalid native count token')
         for r in mapping:crosswalk.append(dict(run=run['id'],method=run['method'],**r))

@@ -1,0 +1,5 @@
+construct	guide_a	guide_b	target_a	target_b	p1	p2	s1a	s1b	s2a	s2b
+n1;n1	n1	n1	NT	NT	405	453	100	148	196	244
+n1;n2	n1	n2	NT	NT	429	482	134	187	240	293
+n2;n1	n2	n1	NT	NT	447	500	152	205	258	311
+n2;n2	n2	n2	NT	NT	472	130	189	248	307	366

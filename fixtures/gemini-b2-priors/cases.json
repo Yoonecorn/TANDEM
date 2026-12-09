@@ -1,0 +1,444 @@
+{
+  "cases": [
+    {
+      "case": "prior_shape_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "prior_shape_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "prior_shape_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_x_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_x_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_x_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_x_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_x_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_x_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_xx_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_xx_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_xx_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_xx_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_xx_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_xx_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_y_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_y_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_y_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_s_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_s_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_s_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_s_scalar_equivalent",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_s_distinct",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_s_reordered",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_x_unnamed",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_x_missing",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_x_duplicate",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_x_extra",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_x_unnamed",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_missing",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_duplicate",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_extra",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_xx_unnamed",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_xx_missing",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_xx_duplicate",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_xx_extra",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_xx_unnamed",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_missing",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_duplicate",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_extra",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_unnamed_valid",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_long",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_y_empty",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_y_duplicate_names",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_unnamed_valid",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_y_long",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_empty",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_duplicate_names",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_s_unnamed_valid",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_s_long",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_s_empty",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_s_duplicate_names",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_unnamed_valid",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_s_long",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_empty",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_duplicate_names",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_short",
+      "safe_rejection": false
+    },
+    {
+      "case": "prior_shape_long",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_unnamed",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_duplicate",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_missing_name",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_empty",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_zero",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_negative",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_nonfinite",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_zero",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_negative",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_nonfinite",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_zero",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_negative",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_nonfinite",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_zero",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_negative",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_nonfinite",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_zero",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_negative",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_nonfinite",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_x_nan",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_xx_nan",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_y_nan",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_s_nan",
+      "safe_rejection": true
+    },
+    {
+      "case": "multiple_negative_controls",
+      "safe_rejection": false
+    },
+    {
+      "case": "multiple_negative_controls_duplicates",
+      "safe_rejection": false
+    },
+    {
+      "case": "all_prior_vectors_combined",
+      "safe_rejection": false
+    },
+    {
+      "case": "scalar_baseline_two_iterations",
+      "safe_rejection": false
+    },
+    {
+      "case": "prior_shape_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_x_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_x_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_xx_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_xx_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_y_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_s_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "sd_s_named_length1_broadcast",
+      "safe_rejection": false
+    },
+    {
+      "case": "mean_y_short_2_of_3_samples",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_short_2_of_3_samples",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_s_short_2_of_3_samples",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_short_2_of_3_samples",
+      "safe_rejection": true
+    },
+    {
+      "case": "prior_shape_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_x_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_x_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_xx_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_xx_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_y_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_y_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "mean_s_na_entry",
+      "safe_rejection": true
+    },
+    {
+      "case": "sd_s_na_entry",
+      "safe_rejection": true
+    }
+  ]
+}
