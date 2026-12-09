@@ -15,7 +15,7 @@ The first command should print `arm64`. The installer requires native Xcode Comm
 
 If the compiler lookup fails, install Apple's Command Line Tools through `xcode-select --install` and wait for macOS to finish. For Rust and Cargo, follow the [Rust installation guide](https://rust-lang.org/tools/install/) from a native Terminal. For Python 3.11, use a native Apple Silicon installation, such as the [Homebrew Python 3.11 formula](https://formulae.brew.sh/formula/python@3.11) if you already use Homebrew. Then open a new Terminal and repeat the checks.
 
-Clone the repository to a new directory. Your GitHub account needs read access to the repository for cloning.
+Clone the public repository to a new directory.
 
 ```sh
 git clone https://github.com/Yoonecorn/TANDEM.git tandem
@@ -33,6 +33,19 @@ open demo-results/01-observed/report/report.svg
 ```
 
 The last terminal line starts with `Examples and verified reports:`. The optional output path must be a new folder whose parent already exists. Quoting paths with spaces keeps them together. Without an output argument, the runner uses a temporary directory. Continue with the [user manual](USER-MANUAL.md) to read the reports.
+
+## Run the source tests
+
+After installation, run the workspace tests with the same locked crates and ICU provider used by the installer.
+
+```sh
+state="$PWD/.tandem/aarch64-apple-darwin"
+TANDEM_ICU_LIB_DIR="$state/icu-78.1/lib" CARGO_HOME="$state/cargo" CARGO_TARGET_DIR="$state/build" \
+  cargo test --workspace --locked --offline --target aarch64-apple-darwin
+"$state/venv/bin/python" -B -m unittest discover -s reporter/tests
+```
+
+The default tests use bundled synthetic fixtures. The separately documented GSE116198 workflow requires the external GEO deposits.
 
 ## Select another Python executable
 

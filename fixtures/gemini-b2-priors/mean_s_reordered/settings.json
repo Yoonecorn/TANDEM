@@ -1,0 +1,1 @@
+{"control": "NT", "force": true, "iterations": 2, "mean_s": {"names": ["S2", "S1"], "values": [0.17, 0.1]}, "prior_profile": "pinned_r_vector_order_v1"}

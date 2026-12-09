@@ -1,0 +1,1 @@
+{"control": "NT", "force": true, "iterations": 2, "prior_profile": "pinned_r_vector_order_v1", "sd_x": {"names": ["c1", "b2", "b1", "a2", "a1"], "values": [0.92, 0.89, 0.8600000000000001, 0.8300000000000001, 0.8]}}

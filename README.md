@@ -27,7 +27,7 @@ Start with a count table, the identities and positions of both guides in each co
 
 ## Quick Start
 
-Open a native Terminal on an Apple Silicon Mac. Before running these commands, check Git, Xcode Command Line Tools, Rust and Cargo, and native Python 3.11 using the [installation guide](docs/INSTALL-AND-EXAMPLES.md). For the private repository, you need read access and [GitHub HTTPS authentication](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#https).
+Open a native Terminal on an Apple Silicon Mac. Before cloning the public repository, check Git, Xcode Command Line Tools, Rust and Cargo, and native Python 3.11 using the [installation guide](docs/INSTALL-AND-EXAMPLES.md).
 
 ```bash
 git clone https://github.com/Yoonecorn/TANDEM.git tandem

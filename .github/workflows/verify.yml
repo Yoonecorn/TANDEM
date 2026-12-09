@@ -1,0 +1,38 @@
+name: Verify TANDEM
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apple-silicon:
+    runs-on: macos-15
+    timeout-minutes: 30
+    env:
+      RUSTUP_TOOLCHAIN: '1.100.0'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+      - name: Install pinned dependencies and build
+        run: |
+          export PATH="$HOME/.cargo/bin:$PATH"
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal
+          TANDEM_PYTHON="$(command -v python)" ./install.sh
+      - name: Test Rust workspace and reporter
+        run: |
+          state="$PWD/.tandem/aarch64-apple-darwin"
+          TANDEM_ICU_LIB_DIR="$state/icu-78.1/lib" CARGO_HOME="$state/cargo" CARGO_TARGET_DIR="$state/build" \
+            cargo test --workspace --locked --offline --target aarch64-apple-darwin
+          "$state/venv/bin/python" -B -m unittest discover -s reporter/tests
+      - name: Run examples and verify report artifacts
+        run: ./run-examples.sh

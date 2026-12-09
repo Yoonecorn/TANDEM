@@ -1,5 +1,15 @@
 /target/
-/fixtures
+/fixtures/*
+!/fixtures/README.md
+!/fixtures/reference-checkpoints.tsv
+!/fixtures/tiny-counts.tsv
+!/fixtures/gemini/
+!/fixtures/gemini-b2-priors/
+!/fixtures/gemini-b2-significance/
+!/fixtures/grape-oracle/
+!/fixtures/grape-oracle-python311/
+!/fixtures/grape-significance-python311/
+!/fixtures/grape-tie-profiles/
 /project-control/
 /.venv/
 __pycache__/

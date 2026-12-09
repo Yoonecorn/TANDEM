@@ -1,0 +1,321 @@
+{
+  "cases": [
+    {
+      "case": "counts_reference_global",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/counts_reference_global.json"
+    },
+    {
+      "case": "counts_reference_local",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/counts_reference_local.json"
+    },
+    {
+      "case": "counts_reference_monotone",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/counts_reference_monotone.json"
+    },
+    {
+      "case": "counts_kde_local",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/counts_kde_local.json"
+    },
+    {
+      "case": "counts_rows_columns_reordered",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/counts_rows_columns_reordered.json"
+    },
+    {
+      "case": "filter_counts_reference_workflow",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/filter_counts_reference_workflow.json"
+    },
+    {
+      "case": "filter_counts_kde_workflow",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/filter_counts_kde_workflow.json"
+    },
+    {
+      "case": "workflow_fc_reference",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/workflow_fc_reference.json"
+    },
+    {
+      "case": "workflow_fc_kde",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/workflow_fc_kde.json"
+    },
+    {
+      "case": "global_nonzero_mean",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "UnqualifiedTieOrder",
+      "source_records_path": "fixtures/grape-significance-python311/global_nonzero_mean.json"
+    },
+    {
+      "case": "local_basic",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/local_basic.json"
+    },
+    {
+      "case": "local_monotone",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/local_monotone.json"
+    },
+    {
+      "case": "local_stride_two",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/local_stride_two.json"
+    },
+    {
+      "case": "local_stride_two_monotone",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "UnqualifiedTieOrder",
+      "source_records_path": "fixtures/grape-significance-python311/local_stride_two_monotone.json"
+    },
+    {
+      "case": "global_empty",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "EmptyPairs",
+      "source_records_path": "fixtures/grape-significance-python311/global_empty.json"
+    },
+    {
+      "case": "global_single",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "InsufficientGlobal",
+      "source_records_path": "fixtures/grape-significance-python311/global_single.json"
+    },
+    {
+      "case": "global_constant",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "ZeroVariance",
+      "source_records_path": "fixtures/grape-significance-python311/global_constant.json"
+    },
+    {
+      "case": "global_nan",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NonFiniteInput",
+      "source_records_path": "fixtures/grape-significance-python311/global_nan.json"
+    },
+    {
+      "case": "global_inf",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NonFiniteInput",
+      "source_records_path": "fixtures/grape-significance-python311/global_inf.json"
+    },
+    {
+      "case": "local_empty",
+      "source_status": "exception",
+      "source_exception": {
+        "message": "index 2 is out of bounds for axis 0 with size 0",
+        "type": "IndexError"
+      },
+      "safe_category": "EmptyPairs",
+      "source_records_path": "fixtures/grape-significance-python311/local_empty.json"
+    },
+    {
+      "case": "local_n_equals_h",
+      "source_status": "exception",
+      "source_exception": {
+        "message": "index 2 is out of bounds for axis 0 with size 2",
+        "type": "IndexError"
+      },
+      "safe_category": "InsufficientWindows",
+      "source_records_path": "fixtures/grape-significance-python311/local_n_equals_h.json"
+    },
+    {
+      "case": "local_no_window",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "InsufficientWindows",
+      "source_records_path": "fixtures/grape-significance-python311/local_no_window.json"
+    },
+    {
+      "case": "local_one_window",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/local_one_window.json"
+    },
+    {
+      "case": "local_constant",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "ZeroVariance",
+      "source_records_path": "fixtures/grape-significance-python311/local_constant.json"
+    },
+    {
+      "case": "local_zero_iqr",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "ZeroVariance",
+      "source_records_path": "fixtures/grape-significance-python311/local_zero_iqr.json"
+    },
+    {
+      "case": "local_nan",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NonFiniteInput",
+      "source_records_path": "fixtures/grape-significance-python311/local_nan.json"
+    },
+    {
+      "case": "local_bad_negative_window",
+      "source_status": "exception",
+      "source_exception": {
+        "message": "range() arg 3 must not be zero",
+        "type": "ValueError"
+      },
+      "safe_category": "InvalidHalfWindow",
+      "source_records_path": "fixtures/grape-significance-python311/local_bad_negative_window.json"
+    },
+    {
+      "case": "local_bad_float_window",
+      "source_status": "exception",
+      "source_exception": {
+        "message": "'float' object cannot be interpreted as an integer",
+        "type": "TypeError"
+      },
+      "safe_category": "InvalidHalfWindow",
+      "source_records_path": "fixtures/grape-significance-python311/local_bad_float_window.json"
+    },
+    {
+      "case": "local_default_500",
+      "source_status": "exception",
+      "source_exception": {
+        "message": "index 500 is out of bounds for axis 0 with size 25",
+        "type": "IndexError"
+      },
+      "safe_category": "InsufficientWindows",
+      "source_records_path": "fixtures/grape-significance-python311/local_default_500.json"
+    },
+    {
+      "case": "local_iqr_outliers",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "ZeroVariance",
+      "source_records_path": "fixtures/grape-significance-python311/local_iqr_outliers.json"
+    },
+    {
+      "case": "local_iqr_exact_bounds",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "ZeroVariance",
+      "source_records_path": "fixtures/grape-significance-python311/local_iqr_exact_bounds.json"
+    },
+    {
+      "case": "local_monotone_nan_window",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NonFiniteInput",
+      "source_records_path": "fixtures/grape-significance-python311/local_monotone_nan_window.json"
+    },
+    {
+      "case": "ties_expected_original",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "UnqualifiedTieOrder",
+      "source_records_path": "fixtures/grape-significance-python311/ties_expected_original.json"
+    },
+    {
+      "case": "ties_expected_reversed",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "UnqualifiedTieOrder",
+      "source_records_path": "fixtures/grape-significance-python311/ties_expected_reversed.json"
+    },
+    {
+      "case": "ties_zscores",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/ties_zscores.json"
+    },
+    {
+      "case": "tie_sort_size_6",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/tie_sort_size_6.json"
+    },
+    {
+      "case": "tie_sort_size_16",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/tie_sort_size_16.json"
+    },
+    {
+      "case": "tie_sort_size_17",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "UnqualifiedTieOrder",
+      "source_records_path": "fixtures/grape-significance-python311/tie_sort_size_17.json"
+    },
+    {
+      "case": "extreme_local",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/extreme_local.json"
+    },
+    {
+      "case": "one_global",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "Qualified",
+      "source_records_path": "fixtures/grape-significance-python311/one_global.json"
+    },
+    {
+      "case": "finite_variance_overflow",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NonFiniteVariance",
+      "source_records_path": "fixtures/grape-significance-python311/finite_variance_overflow.json"
+    },
+    {
+      "case": "nonfinite_z_from_finite",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NonFiniteZ",
+      "source_records_path": "fixtures/grape-significance-python311/nonfinite_z_from_finite.json"
+    },
+    {
+      "case": "near_expected_effects",
+      "source_status": "ok",
+      "source_exception": null,
+      "safe_category": "NearTieOrdering",
+      "source_records_path": "fixtures/grape-significance-python311/near_expected_effects.json"
+    }
+  ],
+  "policy": "fixed source-checkpoint-derived qualifications; no corrected source outputs"
+}

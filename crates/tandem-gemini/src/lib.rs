@@ -1628,10 +1628,7 @@ mod vector_tests {
             .unwrap()
             .to_path_buf();
         let inv: Value = serde_json::from_str(
-            &fs::read_to_string(
-                root.join("project-control/TANDEM-GEMINI-B2/PRIOR-ORACLE-INVENTORY.json"),
-            )
-            .unwrap(),
+            &fs::read_to_string(root.join("fixtures/gemini-b2-priors/cases.json")).unwrap(),
         )
         .unwrap();
         for case in inv["cases"].as_array().unwrap() {
