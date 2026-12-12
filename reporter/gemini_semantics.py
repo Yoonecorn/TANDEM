@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 # Copyright (c) 2026 TANDEM contributors; upstream notices retained.
 """Validate draft2020-12 structure plus data-dependent GEMINI axis/mask invariants.
-Requires jsonschema4.25.1; use the controller's isolated PYTHONPATH dependency.
+Use the installed TANDEM environment for standalone checks.
 No external references, network, scientific refit or output regeneration.
 """
 from pathlib import Path
@@ -82,18 +82,59 @@ def qualification(x,cli):
    for sr,pr,qr in zip(x['scores'][family]['values'],x['scores']['pvalue_'+family]['values'],x['scores']['fdr_'+family]['values']):need(all((a=='NA')==(b=='NA')==(c=='NA')for a,b,c in zip(sr,pr,qr)),'qualification significance masks mismatch')
  if cli:need(x['status']=='success'and'configuration_file_sha256'in md,'CLI must publish only success with exact settings-file hash')
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('instances',nargs='*');ap.add_argument('--schema-dir',type=Path,default=Path(__file__).resolve().parent);ap.add_argument('--cli',action='store_true');ap.add_argument('--report',type=Path);a=ap.parse_args()
- try:from jsonschema import Draft202012Validator
- except ImportError:print('Requires jsonschema4.25.1 (isolated dependency); no subset fallback. Set PYTHONPATH=target/b2-schema-python.',file=sys.stderr);return 2
- validators={}
- for version,name in SCHEMAS.items():
-  schema=load(a.schema_dir/name);Draft202012Validator.check_schema(schema);validators[version]=Draft202012Validator(schema)
- reports=[]
- for path in a.instances:
-  try:
-   x=load(path);reject_nonfinite_tree(x);version=x['metadata']['schema'];need(version in validators,'unsupported result schema');errors=list(itertools.islice(validators[version].iter_errors(x),20));need(not errors,'; '.join('/'+('/'.join(map(str,e.absolute_path)))+': '+e.message for e in errors));(standard if version=='tandem-gemini-standard-1'else qualification)(x,a.cli);reports.append({'path':str(Path(path).resolve()),'decision':'PASS','schema':version,'bytes':Path(path).stat().st_size,'sha256':hashlib.sha256(Path(path).read_bytes()).hexdigest()})
-  except Exception as e:reports.append({'path':str(Path(path).resolve()),'decision':'FAIL','error':str(e)})
- result={'schemas_meta_valid':True,'validator':'jsonschema Draft202012Validator + documented cross-field checks','instances':reports}
- if a.report:a.report.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
- print(json.dumps(result,indent=2,allow_nan=False));return int(any(r['decision']=='FAIL'for r in reports))
-if __name__=='__main__':sys.exit(main())
+    ap = argparse.ArgumentParser()
+    ap.add_argument('instances', nargs='+')
+    ap.add_argument('--schema-dir', type=Path, default=Path(__file__).resolve().parent)
+    ap.add_argument('--cli', action='store_true')
+    ap.add_argument('--report', type=Path)
+    args = ap.parse_args()
+    sys.path.insert(0, str(Path(__file__).resolve().parent / 'vendor'))
+    try:
+        from jsonschema import Draft202012Validator
+    except ImportError:
+        ap.error('Use the Python environment created by install.sh.')
+
+    validators = {}
+    reports = []
+    schemas_valid = True
+    for path in args.instances:
+        try:
+            raw = Path(path).read_bytes()
+            instance = json.loads(raw.decode('utf-8'), parse_constant=die_constant,
+                                  parse_float=finite_float)
+            reject_nonfinite_tree(instance)
+            version = instance['metadata']['schema']
+            need(version in SCHEMAS, 'unsupported result schema')
+            if version not in validators:
+                source = args.schema_dir / SCHEMAS[version]
+                if version == 'tandem-gemini-standard-1' and not source.exists():
+                    source = args.schema_dir / 'gemini-standard.schema.json'
+                try:
+                    schema = load(source)
+                    Draft202012Validator.check_schema(schema)
+                    validators[version] = Draft202012Validator(schema)
+                except Exception:
+                    schemas_valid = False
+                    raise
+            errors = list(itertools.islice(validators[version].iter_errors(instance), 20))
+            need(not errors, '; '.join('/' + '/'.join(map(str, e.absolute_path)) +
+                                      ': ' + e.message for e in errors))
+            check = standard if version == 'tandem-gemini-standard-1' else qualification
+            check(instance, args.cli)
+            reports.append({'path': str(Path(path).resolve()), 'decision': 'PASS',
+                            'schema': version, 'bytes': len(raw),
+                            'sha256': hashlib.sha256(raw).hexdigest()})
+        except Exception as error:
+            reports.append({'path': str(Path(path).resolve()), 'decision': 'FAIL',
+                            'error': str(error)})
+    result = {'schemas_meta_valid': schemas_valid and bool(validators),
+              'validator': 'jsonschema Draft202012Validator + documented cross-field checks',
+              'instances': reports}
+    if args.report:
+        args.report.write_text(json.dumps(result, indent=2, allow_nan=False) + '\n')
+    print(json.dumps(result, indent=2, allow_nan=False))
+    return int(any(r['decision'] == 'FAIL' for r in reports))
+
+
+if __name__ == '__main__':
+    sys.exit(main())

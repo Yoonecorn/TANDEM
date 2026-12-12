@@ -64,6 +64,33 @@ def write_tsv(p, rows, fields):
         w.writerow({k:('null' if row[k] is None else dumps(row[k]).strip() if isinstance(row[k],(list,dict)) else row[k]) for k in fields})
     p.write_text(s.getvalue())
 
+def check_baseline(method, samples, endpoints, native):
+    # The baseline field in record() is the union over the displayed endpoints.
+    declared = {samples[sid]['baseline'] for sid in endpoints}
+    need(declared == set(native), method + ' baseline differs from native controls')
+
+
+def gemini_axes(rows, columns, metadata, bindings):
+    """Mirror the native stable ETP-first selection and shared/matched ETP pools."""
+    need([r['column'] for r in rows] == columns == metadata['source_columns'],
+         'GEMINI source column order mismatch')
+    need(all(r['tp'] in ('ETP', 'LTP') and r['sample'] for r in rows), 'invalid GEMINI sample map')
+    order = sorted(range(len(rows)), key=lambda i: rows[i]['tp'] != 'ETP')
+    need(order == metadata['selected_column_indices'], 'GEMINI selected column order mismatch')
+    late = list(dict.fromkeys(r['sample'] for r in rows if r['tp'] == 'LTP'))
+    early = {}
+    for row in rows:
+        if row['tp'] == 'ETP':
+            early.setdefault(row['sample'], set()).add(bindings[row['column']])
+    need(early and late, 'GEMINI requires ETP and LTP samples')
+    if early.keys().isdisjoint(late):
+        need(len(early) == 1, 'GEMINI ambiguous shared baseline')
+        shared = next(iter(early.values()))
+        return {label: shared for label in late}
+    need(early.keys() >= set(late), 'GEMINI incomplete matched baseline')
+    return {label: early[label] for label in late}
+
+
 def build(manifest):
     path=Path(manifest).resolve()
     manifest_bytes=path.read_bytes()
@@ -177,6 +204,7 @@ def build(manifest):
             need(set(bindings)==set(ch[2:]) and set(groups)=={bindings[c] for c in md['treatment_samples']}, 'GRAPE treatment aggregation mismatch')
             need(all(samples[bindings[c]]['time']<=samples[groups[0]]['time'] for c in md['control_samples']),'GRAPE control time mismatch')
             for col in md['control_samples']+md['treatment_samples']:need(col in ch,'missing native count column')
+            check_baseline('GRAPE', samples, groups, [bindings[c] for c in md['control_samples']])
             prov={r['pair_or_single_id']:r for r in md['row_provenance']};unique([r['pair_or_single_id'] for r in md['row_provenance']],'duplicate GRAPE provenance')
             for row in cr:
                 r=mapping_by_source[row['gRNA']];c=cids[r['construct']]
@@ -219,7 +247,9 @@ def build(manifest):
             need(ch[:5]==['construct','guide_a','guide_b','target_a','target_b'],'unknown GEMINI count schema')
             sh,sr=read_table(sm);need(sh==['column','sample','tp'],'unknown GEMINI sample map')
             need(set(bindings)==set(ch[5:]),'missing native column bindings')
-            need(set(ch[5:])=={r['column'] for r in sr} and len(sr)==len(ch[5:]),'GEMINI column alignment mismatch')
+            baselines = gemini_axes(sr, ch[5:], md, bindings)
+            control = md['settings']['control']
+            controls = {control} if isinstance(control, str) else set(control)
             need(len(cr)==md['input_rows']==len(mapping) and {r['construct'] for r in cr}=={r['source_construct'] for r in mapping},'GEMINI input census mismatch')
             filtered=0;expected=set()
             for row in cr:
@@ -229,19 +259,20 @@ def build(manifest):
                 need(set(r['canonical'])=={c['target_a'],c['target_b']},'canonical mapping mismatch')
                 same=c['target_a']==c['target_b'];filtered+=same
                 if same:warning(run['id']+':'+c['id'],'FILTERED','GEMINI same-target control; original counts retained',str(countpath))
-                elif md['settings']['control'] in r['canonical']:warning(run['id']+':'+c['id'],'NOT_REQUESTED','GEMINI control-linked single-gene input; not a pair observation',str(countpath))
+                elif controls.intersection(r['canonical']):warning(run['id']+':'+c['id'],'NOT_REQUESTED','GEMINI control-linked single-gene input; not a pair observation',str(countpath))
                 else:expected.add(';'.join(r['canonical']))
             need(filtered==md['same_target_filtered'],'same-target census mismatch')
             groups=run['groups']
-            late={r['sample'] for r in sr if r['tp']=='LTP'};need(set(groups)==late,'GEMINI explicit LTP group/time mapping mismatch')
+            need(set(groups)==set(baselines),'GEMINI explicit LTP group/time mapping mismatch')
             pairs_by_id={}
             if d['status']=='success':
                 pairs_by_id={r['pair']:r for r in d['pairs']}
-                need(set(d['samples'])==late and set(pairs_by_id)==expected,'GEMINI planned pair/sample census mismatch')
+                need(d['samples'] == list(baselines), 'GEMINI result sample order mismatch')
+                need(set(pairs_by_id)==expected,'GEMINI planned pair census mismatch')
             conv=d['convergence'];warning(run['id'], 'NONCONVERGED' if d['status']=='error' else 'FORCED' if conv['force_results'] else 'OBSERVED',dumps(conv).strip(),str(result))
             for sample,sids in sorted(groups.items()):
                 need(set(sids)=={bindings[r['column']] for r in sr if r['tp']=='LTP' and r['sample']==sample},'GEMINI sample aggregation mismatch')
-                need(all(samples[bindings[r['column']]]['time']<=samples[sids[0]]['time'] for r in sr if r['tp']=='ETP'),'GEMINI baseline time mismatch')
+                check_baseline('GEMINI', samples, sids, baselines[sample])
                 if d['status']=='success':
                     idx=d['samples'].index(sample)
                     for row in d['genes']:
